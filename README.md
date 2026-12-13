@@ -12,6 +12,8 @@
 
 **Публикация:** [github.com/diana-petrova/ivangorod-iduedu](https://github.com/diana-petrova/ivangorod-iduedu)
 
+**Ноутбук с таблицами и картами:** [`notebooks/ivangorod_accessibility.ipynb`](notebooks/ivangorod_accessibility.ipynb)
+
 > В файлах, папках и коде сохранены технические имена `baseline` и `mp`,
 > чтобы не ломать скрипты и совместимость с dashboard одногруппницы.
 > В интерфейсе, отчётах и подписях используются «Базовый сценарий» и «Предложение».
@@ -163,6 +165,8 @@ output/
   dashboard/                 blocks_metrics.geojson/csv по сценариям, networks/ для карты
   comparison/                сравнение, карты, crosswalk
 dashboard.html               интерактивная карта
+notebooks/
+  ivangorod_accessibility.ipynb  таблицы и карты для просмотра
 inbox/                       исходные архивы
 ```
 
@@ -179,6 +183,9 @@ python -m venv .venv
 # 3. Дашборд
 .\.venv\Scripts\python.exe -m http.server 8000
 # открыть http://localhost:8000/dashboard.html
+
+# 4. Ноутбук с таблицами и картами
+# открыть notebooks/ivangorod_accessibility.ipynb в Jupyter
 ```
 
 Отдельные этапы:
