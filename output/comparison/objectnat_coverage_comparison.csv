@@ -1,0 +1,13 @@
+﻿group,label,mode,baseline_area_km2,mp_area_km2,delta_km2
+education,Образование,intermodal_local_summer,3.043,5.703,2.66
+healthcare,Здравоохранение,intermodal_local_summer,2.727,4.811,2.084
+recreation,Рекреация,intermodal_local_summer,3.835,6.259,2.4240000000000004
+retail,Торговля,intermodal_local_summer,3.014,5.992,2.978
+social_sphere,Социальная сфера,intermodal_local_summer,1.062,1.062,0.0
+transport,Транспорт,intermodal_local_summer,3.423,6.039,2.6159999999999997
+education,Образование,walk,3.043,5.702,2.659
+healthcare,Здравоохранение,walk,2.727,4.811,2.084
+recreation,Рекреация,walk,3.835,6.259,2.4240000000000004
+retail,Торговля,walk,3.015,5.992,2.977
+social_sphere,Социальная сфера,walk,1.048,1.048,0.0
+transport,Транспорт,walk,3.424,6.039,2.6149999999999998

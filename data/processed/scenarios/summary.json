@@ -1,0 +1,97 @@
+{
+  "scenarios": [
+    {
+      "key": "baseline",
+      "label": "Исходный датасет",
+      "blocks": 129,
+      "blocks_area_km2": 53.58,
+      "buildings": 1082,
+      "residential_buildings": 485,
+      "population": 9635.0,
+      "services": 280,
+      "service_types": 71,
+      "service_groups": {
+        "infrastructure": 50,
+        "retail": 34,
+        "nature": 31,
+        "transport": 30,
+        "recreation": 30,
+        "culture": 21,
+        "special": 20,
+        "healthcare": 18,
+        "household_services": 14,
+        "education": 10,
+        "food": 7,
+        "tourism": 6,
+        "industry": 4,
+        "other": 4,
+        "social_sphere": 1
+      },
+      "coverage_groups": [
+        "education",
+        "healthcare",
+        "social_sphere",
+        "retail",
+        "recreation",
+        "transport"
+      ],
+      "key_service_types": [
+        "school",
+        "kindergarten",
+        "polyclinic",
+        "hospital",
+        "pharmacy",
+        "supermarket",
+        "park",
+        "bus_stop"
+      ]
+    },
+    {
+      "key": "mp",
+      "label": "МП 13.12.26",
+      "blocks": 193,
+      "blocks_area_km2": 53.55,
+      "buildings": 1297,
+      "residential_buildings": 619,
+      "population": 17296.0,
+      "services": 426,
+      "service_types": 71,
+      "service_groups": {
+        "retail": 70,
+        "infrastructure": 51,
+        "recreation": 50,
+        "transport": 45,
+        "healthcare": 33,
+        "nature": 31,
+        "education": 29,
+        "household_services": 28,
+        "culture": 24,
+        "food": 24,
+        "special": 20,
+        "tourism": 11,
+        "industry": 5,
+        "other": 4,
+        "social_sphere": 1
+      },
+      "coverage_groups": [
+        "education",
+        "healthcare",
+        "social_sphere",
+        "retail",
+        "recreation",
+        "transport"
+      ],
+      "key_service_types": [
+        "school",
+        "kindergarten",
+        "polyclinic",
+        "hospital",
+        "pharmacy",
+        "supermarket",
+        "park",
+        "bus_stop"
+      ]
+    }
+  ],
+  "crosswalk_rows": 129
+}

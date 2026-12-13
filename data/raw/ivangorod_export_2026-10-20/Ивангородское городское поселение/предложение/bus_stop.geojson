@@ -1,0 +1,22 @@
+{
+"type": "FeatureCollection",
+"name": "bus_stop",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.22388144419708, 59.381547151294896 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.215795215960217, 59.390059398143208 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.21597156003067, 59.390202580903875 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.222049988083896, 59.386839669604967 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.225197160461978, 59.382021242559823 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.214172656965886, 59.3835584568466 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.222097342111962, 59.387241796476708 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.214739197267217, 59.383771242389685 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "остановка наземного общественного транспорта", "capacity": null }, "geometry": null }
+]
+}

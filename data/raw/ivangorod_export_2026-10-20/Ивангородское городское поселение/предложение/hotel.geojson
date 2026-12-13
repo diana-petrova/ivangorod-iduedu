@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "hotel",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 110, "service_name": "гостиница", "capacity": null }, "geometry": { "type": "MultiPoint", "coordinates": [ [ 28.224686105116199, 59.383804061612125 ] ] } },
+{ "type": "Feature", "properties": { "service_id": 110, "service_name": "гостиница", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 110, "service_name": "гостиница", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 110, "service_name": "гостиница", "capacity": null }, "geometry": null }
+]
+}

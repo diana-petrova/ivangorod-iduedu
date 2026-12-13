@@ -1,0 +1,16 @@
+﻿group,label,baseline,mp,delta
+retail,торговля,34,70,36
+infrastructure,инфраструктура,50,51,1
+recreation,рекреация,30,50,20
+transport,транспорт,30,45,15
+healthcare,здравоохранение,18,33,15
+nature,природа,31,31,0
+education,образование,10,29,19
+household_services,услуги,14,28,14
+culture,культура,21,24,3
+food,общепит,7,24,17
+special,специальное,20,20,0
+tourism,туризм,6,11,5
+industry,промышленность,4,5,1
+other,прочее,4,4,0
+social_sphere,социальная сфера,1,1,0

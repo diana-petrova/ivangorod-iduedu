@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "pitch",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.223092392264224, 59.382083723335498 ] } },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.226206465292055, 59.383913183357194 ] } },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_name": "спортивная площадка", "service_id": null, "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.215133709519282, 59.389419349346646 ] } }
+]
+}

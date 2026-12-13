@@ -1,0 +1,7 @@
+﻿group,label,objects,area_km2,share_boundary
+education,Образование,29,5.702,0.0829
+healthcare,Здравоохранение,33,4.811,0.0699
+social_sphere,Социальная сфера,1,1.048,0.0152
+retail,Торговля,70,5.992,0.0871
+recreation,Рекреация,50,6.259,0.091
+transport,Транспорт,45,6.039,0.0878

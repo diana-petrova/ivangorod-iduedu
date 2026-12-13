@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "cafe",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.226243844017603, 59.382783003893366 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.214827726515729, 59.388314006636016 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.222840647920879, 59.385968413246381 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.211935173938095, 59.369930071883502 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.203616641774214, 59.354631358197757 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.202855167262676, 59.356560246221093 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.227753076291364, 59.364309977788857 ] } },
+{ "type": "Feature", "properties": { "service_id": 61, "service_name": "кафе", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.2179923575526, 59.353149333187027 ] } }
+]
+}

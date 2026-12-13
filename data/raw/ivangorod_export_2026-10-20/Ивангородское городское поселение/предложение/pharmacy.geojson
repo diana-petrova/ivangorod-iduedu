@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "pharmacy",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.221466110722865, 59.384786837502531 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.220904415086693, 59.382413731746276 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.217384885172041, 59.388787097277003 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.222409119281746, 59.385855040270926 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": null },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.212863007455081, 59.354657774915367 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.213430804544629, 59.355449859527695 ] } },
+{ "type": "Feature", "properties": { "service_id": 34, "service_name": "аптека", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.202747254043899, 59.357810771315194 ] } }
+]
+}

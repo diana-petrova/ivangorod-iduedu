@@ -1,0 +1,123 @@
+{
+  "generated": "2026-12-14",
+  "baseline": {
+    "scenario": "baseline",
+    "blocks": 129,
+    "population": 9635.0,
+    "services": 280,
+    "school_capacity": 1080.0,
+    "kindergarten_capacity": 542.0,
+    "median_service_access_any_min": 4.350562194487368,
+    "share_population_15min_education": 0.9883757135443695,
+    "share_population_15min_healthcare": 0.9854696419304618,
+    "share_population_15min_school": 0.8775298391281785,
+    "share_population_15min_kindergarten": 0.8748313440581215,
+    "share_population_15min_polyclinic": 0.29372080954852103,
+    "share_population_15min_hospital": 0.29891022314478466,
+    "share_population_15min_pharmacy": 0.7259989621172808,
+    "share_population_15min_supermarket": 0.9860923715620135,
+    "share_population_15min_park": 0.877737415672029,
+    "share_population_15min_bus_stop": 0.9886870783601454,
+    "share_population_15min_social_sphere": 0.5241307732226258,
+    "median_school_access_min": 18.004260213949806,
+    "median_polyclinic_access_min": 32.11754247576708
+  },
+  "mp": {
+    "scenario": "mp",
+    "blocks": 193,
+    "population": 17296.0,
+    "services": 426,
+    "school_capacity": 1900.0,
+    "kindergarten_capacity": 1092.0,
+    "median_service_access_any_min": 3.382610629572467,
+    "share_population_15min_education": 1.0,
+    "share_population_15min_healthcare": 0.9780296022201665,
+    "share_population_15min_school": 0.8530874190564293,
+    "share_population_15min_kindergarten": 0.9374421831637373,
+    "share_population_15min_polyclinic": 0.707099907493062,
+    "share_population_15min_hospital": 0.2578630897317299,
+    "share_population_15min_pharmacy": 0.9780296022201665,
+    "share_population_15min_supermarket": 0.8988205365402405,
+    "share_population_15min_park": 0.8177613320999075,
+    "share_population_15min_bus_stop": 1.0,
+    "share_population_15min_social_sphere": 0.45235892691951896,
+    "median_school_access_min": 13.818255092462698,
+    "median_polyclinic_access_min": 17.72111202434132
+  },
+  "key_services_walk": [
+    {
+      "indicator": "bus_stop",
+      "label": "Остановка",
+      "baseline_share_15min": 0.9886870783601454,
+      "mp_share_15min": 1.0,
+      "delta_pp": 1.1312921639854645,
+      "baseline_population_covered": 9526.0,
+      "mp_population_covered": 17296.0
+    },
+    {
+      "indicator": "hospital",
+      "label": "Больница",
+      "baseline_share_15min": 0.29891022314478466,
+      "mp_share_15min": 0.2578630897317299,
+      "delta_pp": -4.104713341305477,
+      "baseline_population_covered": 2880.0,
+      "mp_population_covered": 4460.0
+    },
+    {
+      "indicator": "kindergarten",
+      "label": "Детский сад",
+      "baseline_share_15min": 0.8748313440581215,
+      "mp_share_15min": 0.9374421831637373,
+      "delta_pp": 6.261083910561583,
+      "baseline_population_covered": 8429.0,
+      "mp_population_covered": 16214.0
+    },
+    {
+      "indicator": "park",
+      "label": "Парк",
+      "baseline_share_15min": 0.877737415672029,
+      "mp_share_15min": 0.8177613320999075,
+      "delta_pp": -5.9976083572121475,
+      "baseline_population_covered": 8457.0,
+      "mp_population_covered": 14144.0
+    },
+    {
+      "indicator": "pharmacy",
+      "label": "Аптека",
+      "baseline_share_15min": 0.7259989621172808,
+      "mp_share_15min": 0.9780296022201665,
+      "delta_pp": 25.20306401028858,
+      "baseline_population_covered": 6995.0,
+      "mp_population_covered": 16916.0
+    },
+    {
+      "indicator": "polyclinic",
+      "label": "Поликлиника",
+      "baseline_share_15min": 0.29372080954852103,
+      "mp_share_15min": 0.707099907493062,
+      "delta_pp": 41.33790979445409,
+      "baseline_population_covered": 2830.0,
+      "mp_population_covered": 12230.0
+    },
+    {
+      "indicator": "school",
+      "label": "Школа",
+      "baseline_share_15min": 0.8775298391281785,
+      "mp_share_15min": 0.8530874190564293,
+      "delta_pp": -2.444242007174924,
+      "baseline_population_covered": 8455.0,
+      "mp_population_covered": 14755.0
+    },
+    {
+      "indicator": "supermarket",
+      "label": "Супермаркет",
+      "baseline_share_15min": 0.9860923715620135,
+      "mp_share_15min": 0.8988205365402405,
+      "delta_pp": -8.727183502177294,
+      "baseline_population_covered": 9501.0,
+      "mp_population_covered": 15546.0
+    }
+  ],
+  "matched_baseline_blocks": 127,
+  "matched_mp_blocks": 191
+}

@@ -1,0 +1,93 @@
+{
+  "scenario": "mp",
+  "mode": "walk",
+  "mode_label": "Пешком",
+  "graph": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\data\\processed\\ivangorod_walk.urbangraph",
+  "generated_at_utc": "2026-12-13T21:38:58+00:00",
+  "coverage_groups": [
+    "education",
+    "healthcare",
+    "social_sphere",
+    "retail",
+    "recreation",
+    "transport"
+  ],
+  "coverage_cutoff_min": 15,
+  "isochrone_cutoffs_min": [
+    10,
+    15,
+    20,
+    30
+  ],
+  "all_blocks": 193,
+  "key_blocks": 15,
+  "key_block_ids": [
+    3,
+    4,
+    18,
+    19,
+    20,
+    33,
+    41,
+    78,
+    79,
+    88,
+    91,
+    92,
+    132,
+    138,
+    145
+  ],
+  "coverage": [
+    {
+      "group": "education",
+      "label": "Образование",
+      "objects": 29,
+      "area_km2": 5.702,
+      "share_boundary": 0.0829
+    },
+    {
+      "group": "healthcare",
+      "label": "Здравоохранение",
+      "objects": 33,
+      "area_km2": 4.811,
+      "share_boundary": 0.0699
+    },
+    {
+      "group": "social_sphere",
+      "label": "Социальная сфера",
+      "objects": 1,
+      "area_km2": 1.048,
+      "share_boundary": 0.0152
+    },
+    {
+      "group": "retail",
+      "label": "Торговля",
+      "objects": 70,
+      "area_km2": 5.992,
+      "share_boundary": 0.0871
+    },
+    {
+      "group": "recreation",
+      "label": "Рекреация",
+      "objects": 50,
+      "area_km2": 6.259,
+      "share_boundary": 0.091
+    },
+    {
+      "group": "transport",
+      "label": "Транспорт",
+      "objects": 45,
+      "area_km2": 6.039,
+      "share_boundary": 0.0878
+    }
+  ],
+  "runtime_sec": 11.91,
+  "params": {
+    "geometry_type": "ways",
+    "road_buffer_size_m": 5.0,
+    "off_network_distance_m": 150.0,
+    "arrival_time": null,
+    "departure_time": null
+  }
+}

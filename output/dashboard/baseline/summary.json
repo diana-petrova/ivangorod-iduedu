@@ -1,0 +1,22 @@
+{
+  "scenario": "baseline",
+  "blocks": 129,
+  "population": 9635.0,
+  "services": 280,
+  "school_capacity": 1080.0,
+  "kindergarten_capacity": 542.0,
+  "median_service_access_any_min": 4.350562194487368,
+  "share_population_15min_education": 0.9883757135443695,
+  "share_population_15min_healthcare": 0.9854696419304618,
+  "share_population_15min_school": 0.8775298391281785,
+  "share_population_15min_kindergarten": 0.8748313440581215,
+  "share_population_15min_polyclinic": 0.29372080954852103,
+  "share_population_15min_hospital": 0.29891022314478466,
+  "share_population_15min_pharmacy": 0.7259989621172808,
+  "share_population_15min_supermarket": 0.9860923715620135,
+  "share_population_15min_park": 0.877737415672029,
+  "share_population_15min_bus_stop": 0.9886870783601454,
+  "share_population_15min_social_sphere": 0.5241307732226258,
+  "median_school_access_min": 18.004260213949806,
+  "median_polyclinic_access_min": 32.11754247576708
+}

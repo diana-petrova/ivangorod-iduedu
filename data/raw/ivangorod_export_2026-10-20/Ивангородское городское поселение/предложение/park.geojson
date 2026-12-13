@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "park",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "park", "capacity": null }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 28.222704765530938, 59.352613171146857 ], [ 28.223280314012907, 59.353694471180013 ], [ 28.222980282070502, 59.354613891323915 ], [ 28.218534316384311, 59.355005144191878 ], [ 28.217202241866982, 59.352948136066303 ], [ 28.217723829699402, 59.352527486638941 ], [ 28.222704765530938, 59.352613171146857 ] ] ] ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "парк", "capacity": null }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 28.225528646437184, 59.382168120389537 ], [ 28.229667066900323, 59.382991222507194 ], [ 28.225702191367091, 59.385185981478145 ], [ 28.225528646437184, 59.382168120389537 ] ] ] ] } }
+]
+}

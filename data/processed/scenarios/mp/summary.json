@@ -1,0 +1,46 @@
+{
+  "key": "mp",
+  "label": "МП 13.12.26",
+  "blocks": 193,
+  "blocks_area_km2": 53.55,
+  "buildings": 1297,
+  "residential_buildings": 619,
+  "population": 17296.0,
+  "services": 426,
+  "service_types": 71,
+  "service_groups": {
+    "retail": 70,
+    "infrastructure": 51,
+    "recreation": 50,
+    "transport": 45,
+    "healthcare": 33,
+    "nature": 31,
+    "education": 29,
+    "household_services": 28,
+    "culture": 24,
+    "food": 24,
+    "special": 20,
+    "tourism": 11,
+    "industry": 5,
+    "other": 4,
+    "social_sphere": 1
+  },
+  "coverage_groups": [
+    "education",
+    "healthcare",
+    "social_sphere",
+    "retail",
+    "recreation",
+    "transport"
+  ],
+  "key_service_types": [
+    "school",
+    "kindergarten",
+    "polyclinic",
+    "hospital",
+    "pharmacy",
+    "supermarket",
+    "park",
+    "bus_stop"
+  ]
+}

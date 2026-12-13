@@ -1,0 +1,31 @@
+{
+  "scenario": "baseline",
+  "mode": "drive",
+  "label": "Автомобиль",
+  "graph": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\data\\processed\\ivangorod_drive.urbangraph",
+  "departure_time": null,
+  "generated_at_utc": "2026-12-13T21:57:05+00:00",
+  "graph_nodes": 183,
+  "graph_edges": 227,
+  "origins": 0,
+  "services": 0,
+  "thresholds_min": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "headline_min": 15,
+  "summary": [],
+  "block_matrices": {
+    "time": [
+      129,
+      129
+    ],
+    "distance": [
+      129,
+      129
+    ]
+  }
+}

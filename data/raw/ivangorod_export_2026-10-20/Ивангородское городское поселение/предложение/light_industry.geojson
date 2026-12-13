@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "light_industry",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": null, "service_name": "объект легкой промышленности", "capacity": null }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 28.228110738561877, 59.361029199704568 ], [ 28.229402937732967, 59.36438052867237 ], [ 28.227464638976329, 59.364586301244913 ], [ 28.226172439805236, 59.361229112820006 ], [ 28.228110738561877, 59.361029199704568 ] ] ] } }
+]
+}
