@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-12-13T23:15:50+00:00",
+  "graphs": {
+    "walk": "data\\processed\\ivangorod_walk.urbangraph",
+    "pt": "data\\processed\\ivangorod_pt_local_summer_2026-06-15.urbangraph",
+    "intermodal": "data\\processed\\ivangorod_intermodal_local_summer_2026-06-15.urbangraph"
+  },
+  "layers": {
+    "walk_network": 1873,
+    "pt_network": 63,
+    "pt_stops": 15,
+    "intermodal_network": 1936
+  },
+  "notes": [
+    "Все слои в EPSG:4326, геометрия упрощена.",
+    "PT-сеть — маршруты 7/81, летний будний день 2026-06-15.",
+    "Интермодальный слой — пешеходная сеть + PT 7/81."
+  ]
+}

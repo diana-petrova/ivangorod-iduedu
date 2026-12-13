@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ивангород: доступность сервисов — базовый сценарий и предложение</title>
+  <title>Ивангород: транспортная доступность</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
     :root {
@@ -13,6 +13,7 @@
       --muted: #667085;
       --accent: #1f6f5c;
       --line: #d8d2c4;
+      --soft: #eef6f2;
     }
     * { box-sizing: border-box; }
     html, body { height: 100%; margin: 0; }
@@ -24,63 +25,196 @@
       flex-direction: column;
     }
     header {
-      padding: 14px 22px 12px;
+      padding: 13px 22px;
       background: linear-gradient(120deg, #183b33, #2f6b5b);
       color: #f8f4ea;
       display: flex;
       flex-wrap: wrap;
-      gap: 14px 28px;
-      align-items: end;
+      gap: 12px 28px;
+      align-items: center;
       justify-content: space-between;
     }
     header h1 { margin: 0; font-size: 21px; line-height: 1.2; }
-    header p { margin: 4px 0 0; color: #d7e8e1; font-size: 12.5px; max-width: 720px; }
     .kpis { display: flex; gap: 18px; flex-wrap: wrap; }
-    .kpi { min-width: 88px; }
-    .kpi b { display: block; font-size: 20px; font-weight: 700; }
-    .kpi span { font-size: 11px; color: #cfe4dc; text-transform: uppercase; letter-spacing: .05em; }
-    .toolbar {
-      display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center;
-      padding: 10px 18px; background: var(--panel); border-bottom: 1px solid var(--line);
-      position: relative; z-index: 1000;
-    }
-    .toolbar label { font-size: 12px; color: var(--muted); display: flex; gap: 5px; align-items: center; }
-    select {
-      font: inherit; font-size: 12.5px; padding: 5px 8px; border: 1px solid var(--line);
-      border-radius: 6px; background: #fff; color: var(--ink);
-    }
-    .check { display: inline-flex; gap: 5px; align-items: center; font-size: 12.5px; color: var(--ink); }
+    .kpi { min-width: 84px; }
+    .kpi b { display: block; font-size: 19px; font-weight: 700; }
+    .kpi span { font-size: 10.5px; color: #cfe4dc; text-transform: uppercase; letter-spacing: .05em; }
     .layout { display: flex; min-height: 0; flex: 1; }
-    #map { flex: 1; min-height: 420px; background: #dfe8e5; }
     aside {
-      width: 300px; min-width: 260px; background: var(--panel); border-left: 1px solid var(--line);
-      padding: 14px 16px; overflow: auto;
+      width: 330px;
+      min-width: 300px;
+      background: var(--panel);
+      border-right: 1px solid var(--line);
+      padding: 14px 16px 18px;
+      overflow: auto;
     }
-    aside h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 8px; }
-    .legend { border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-bottom: 16px; background: #fff; }
-    .legend-gradient { height: 12px; border-radius: 4px; margin: 5px 0; }
-    .legend-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
-    .note { font-size: 12px; color: var(--muted); line-height: 1.45; margin: 0 0 12px; }
-    .note b { color: var(--ink); }
-    .links a { display: block; font-size: 12px; color: var(--accent); text-decoration: none; margin: 4px 0; }
-    .links a:hover { text-decoration: underline; }
-    #status { font-size: 12px; color: var(--muted); min-height: 18px; }
-    .leaflet-popup-content { font-size: 12px; line-height: 1.45; }
+    aside section { padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+    aside section:last-of-type { border-bottom: 0; }
+    aside h2 {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+    .field { display: block; font-size: 11.5px; color: var(--muted); margin: 0 0 9px; }
+    .field select {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      font: inherit;
+      font-size: 12.5px;
+      padding: 7px 8px;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: #fff;
+      color: var(--ink);
+    }
+    .segmented {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+      padding: 3px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: #f4f0e7;
+    }
+    .segmented button {
+      font: inherit;
+      font-size: 11.5px;
+      line-height: 1.2;
+      padding: 7px 5px;
+      border: 0;
+      border-radius: 6px;
+      color: var(--muted);
+      background: transparent;
+      cursor: pointer;
+    }
+    .segmented button.active {
+      background: #fff;
+      color: var(--accent);
+      font-weight: 700;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    }
+    .explain {
+      margin-top: 8px;
+      padding: 9px 10px;
+      border-left: 3px solid var(--accent);
+      border-radius: 0 7px 7px 0;
+      background: var(--soft);
+      font-size: 11.5px;
+      line-height: 1.45;
+    }
+    .explain b { color: var(--accent); }
+    .hint { margin: 6px 0 0; color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+    .layers { display: grid; gap: 8px; margin-top: 10px; }
+    .check {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12.5px;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .swatch {
+      display: inline-block;
+      width: 16px;
+      height: 10px;
+      border-radius: 3px;
+      flex: 0 0 auto;
+    }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #1f78b4; box-shadow: 0 0 0 1px #fff; }
+    .coverage { background: #4fa68d; border: 1px solid #2f7d63; }
+    .iso { background: #f2cf6b; border: 1px solid #b08a2e; }
+    .subcontrols {
+      margin: 9px 0 0 25px;
+      padding: 9px 10px;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+      background: #fbf8f1;
+    }
+    .legend {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      background: #fff;
+    }
+    .legend-title { font-size: 12px; font-weight: 700; line-height: 1.3; }
+    .legend-gradient { height: 11px; border-radius: 4px; margin: 7px 0 5px; }
+    .legend-labels { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--muted); }
+    .legend-caption { margin-top: 6px; font-size: 10.5px; color: var(--muted); }
+    .legend-note { margin-top: 3px; font-size: 10.5px; color: var(--muted); }
+    .line-legend { display: grid; gap: 5px; margin-top: 8px; font-size: 11px; color: var(--muted); }
+    .line-key { display: flex; align-items: center; gap: 7px; }
+    .line-key[hidden] { display: none; }
+    .line {
+      display: inline-block;
+      width: 24px;
+      height: 3px;
+      border-radius: 2px;
+      flex: 0 0 auto;
+    }
+    .line.walk { background: #1d4ed8; }
+    .line.route7 { background: #d97706; }
+    .line.route81 { background: #7c3aed; }
+    .explain-box {
+      margin-top: 4px;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fbf8f1;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+    .explain-box summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+    .explain-box p { margin: 7px 0 0; }
+    .explain-box b { color: var(--ink); }
+    .note {
+      margin: 14px 0 0;
+      padding: 8px 9px;
+      border-radius: 7px;
+      background: #fff4e5;
+      color: #7a4b12;
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+    #map { position: relative; flex: 1; min-height: 420px; background: #dfe8e5; }
+    .line-legend[hidden], .subcontrols[hidden] { display: none; }
+    #status {
+      position: absolute;
+      left: 12px;
+      bottom: 34px;
+      z-index: 1000;
+      padding: 5px 8px;
+      border-radius: 6px;
+      background: rgba(255,253,248,.92);
+      color: var(--muted);
+      font-size: 11px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.12);
+      pointer-events: none;
+    }
+    .leaflet-popup-content { font-size: 12px; line-height: 1.5; }
     .popup-title { font-weight: 700; margin-bottom: 4px; }
-    .pill { display: inline-block; padding: 1px 6px; border-radius: 99px; background: #eef6f2; color: #1f6f5c; font-size: 11px; }
-    @media (max-width: 850px) {
+    .pill {
+      display: inline-block;
+      padding: 1px 6px;
+      margin-bottom: 5px;
+      border-radius: 99px;
+      background: #eef6f2;
+      color: #1f6f5c;
+      font-size: 10.5px;
+    }
+    @media (max-width: 900px) {
       .layout { flex-direction: column; }
-      aside { width: auto; border-left: 0; border-top: 1px solid var(--line); max-height: 38vh; }
-      #map { min-height: 52vh; }
+      aside { width: auto; min-width: 0; border-right: 0; border-bottom: 1px solid var(--line); max-height: 52vh; }
+      #map { min-height: 48vh; }
     }
   </style>
 </head>
 <body>
 <header>
-  <div>
-    <h1>Ивангород: доступность сервисов</h1>
-    <p>Базовый сценарий и предложение (проект межевания 13.12.26). Пешком и пешком + местные автобусы 7/81. Порог — 15 минут; ObjectNat — зоны покрытия и изохроны.</p>
-  </div>
+  <h1>Ивангород: транспортная доступность</h1>
   <div class="kpis">
     <div class="kpi"><b id="kpi-population">—</b><span>Население</span></div>
     <div class="kpi"><b id="kpi-blocks">—</b><span>Кварталов</span></div>
@@ -89,147 +223,272 @@
   </div>
 </header>
 
-<div class="toolbar">
-  <label>Сценарий
-    <select id="scenario">
-      <option value="baseline">Базовый сценарий</option>
-      <option value="mp">Предложение</option>
-    </select>
-  </label>
-  <label>Показатель
-    <select id="metric">
-      <optgroup label="Ключевые сервисы, 15 мин">
-        <option value="school_share_15min">Школа</option>
-        <option value="kindergarten_share_15min">Детский сад</option>
-        <option value="polyclinic_share_15min">Поликлиника</option>
-        <option value="hospital_share_15min">Больница</option>
-        <option value="pharmacy_share_15min">Аптека</option>
-        <option value="supermarket_share_15min">Супермаркет</option>
-        <option value="park_share_15min">Парк</option>
-        <option value="bus_stop_share_15min">Остановка</option>
-      </optgroup>
-      <optgroup label="Группы сервисов, 15 мин">
-        <option value="education_share_15min">Образование</option>
-        <option value="healthcare_share_15min">Здравоохранение</option>
-        <option value="social_sphere_share_15min">Социальная сфера</option>
-        <option value="retail_share_15min">Торговля</option>
-        <option value="recreation_share_15min">Рекреация</option>
-        <option value="transport_share_15min">Транспорт</option>
-      </optgroup>
-      <optgroup label="Доступность и обеспеченность">
-        <option value="service_access_any_min">Ближайший любой сервис, мин</option>
-        <option value="provision_strong">Обеспеченность школами</option>
-        <option value="kindergarten_provision_strong">Обеспеченность детсадами</option>
-        <option value="population">Население</option>
-      </optgroup>
-    </select>
-  </label>
-  <span class="check"><input type="checkbox" id="toggle-services" checked> Сервисы</span>
-  <span class="check"><input type="checkbox" id="toggle-coverage"> Покрытие ObjectNat</span>
-  <span class="check"><input type="checkbox" id="toggle-iso"> Изохроны 15 мин</span>
-  <label>Слой
-    <select id="coverage-group">
-      <option value="education">Образование</option>
-      <option value="healthcare">Здравоохранение</option>
-      <option value="social_sphere">Социальная сфера</option>
-      <option value="retail">Торговля</option>
-      <option value="recreation">Рекреация</option>
-      <option value="transport">Транспорт</option>
-    </select>
-  </label>
-  <label>Режим ObjectNat
-    <select id="coverage-mode">
-      <option value="walk">Пешком</option>
-      <option value="intermodal_local_summer">Пешком + 7/81</option>
-    </select>
-  </label>
-  <span id="status"></span>
-</div>
-
 <div class="layout">
-  <div id="map"></div>
   <aside>
-    <h2>Легенда</h2>
-    <div class="legend">
-      <div id="legend-title" style="font-size:12px;font-weight:600;">—</div>
-      <div class="legend-gradient" id="legend-gradient"></div>
-      <div class="legend-labels"><span id="legend-min">—</span><span id="legend-mid">—</span><span id="legend-max">—</span></div>
-    </div>
-    <h2>Как читать</h2>
-    <p class="note">
-      Доли — доля населения квартала, для которой сервис доступен за 15 минут.
-      Для предложения население аномально завышено, поэтому сравнивайте <b>проценты и Δ п.п.</b>, а не абсолютные числа.
-    </p>
-    <p class="note">
-      Цвет: для долей и населения — красный = низкое значение, зелёный = высокое;
-      для времени — зелёный = быстро, красный = медленно.
-    </p>
-    <p class="note">
-      ObjectNat: покрытие — от сервисов к кварталам; изохроны — от кварталов по уличной сети.
-      Для ОТ время по расписанию GTFS, расстояние приблизительное из-за схематичных <code>shapes.txt</code>.
-    </p>
-    <h2>Данные</h2>
-    <div class="links">
-      <a href="output/comparison/comparison.md">Сравнение базового сценария и предложения</a>
-      <a href="output/objectnat/objectnat_summary.md">ObjectNat: покрытие и изохроны</a>
-      <a href="output/dashboard/baseline/blocks_metrics.geojson">Метрики базового сценария (GeoJSON)</a>
-      <a href="output/dashboard/mp/blocks_metrics.geojson">Метрики предложения (GeoJSON)</a>
-      <a href="output/comparison/maps/school_share_15min.png">Карта школ (PNG)</a>
-    </div>
-    <p class="note" style="margin-top:14px;">
-      Локально: запустите <code>python -m http.server 8000</code> в корне репозитория и откройте
-      <code>http://localhost:8000/dashboard.html</code>.
-    </p>
+    <section>
+      <h2>Сценарий</h2>
+      <div class="segmented" id="scenario-switch">
+        <button type="button" data-scenario="baseline" class="active">Базовый сценарий</button>
+        <button type="button" data-scenario="mp">Предложение</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Цвет кварталов</h2>
+      <label class="field">Сервис
+        <select id="service"></select>
+      </label>
+      <label class="field">Что измеряем
+        <select id="measure">
+          <option value="share">Доля жителей в 15 мин</option>
+          <option value="time">Время до ближайшего, мин</option>
+          <option value="count">Объектов в 15 мин</option>
+        </select>
+      </label>
+      <div class="explain" id="metric-explain"></div>
+    </section>
+
+    <section>
+      <h2>Слои поверх карты</h2>
+      <label class="field">Сеть
+        <select id="network">
+          <option value="none">Не показывать</option>
+          <option value="walk">Пешеходная сеть</option>
+          <option value="pt">Транспорт 7/81</option>
+          <option value="intermodal">Интермодальная: пешком + 7/81</option>
+        </select>
+      </label>
+      <p class="hint" id="network-help"></p>
+      <div class="line-legend" id="network-legend" hidden>
+        <div class="line-key" data-network="walk"><span class="line walk"></span> пешеходные ребра</div>
+        <div class="line-key" data-network="pt"><span class="line route7"></span> маршрут 7</div>
+        <div class="line-key" data-network="pt"><span class="line route81"></span> маршрут 81</div>
+      </div>
+
+      <div class="layers">
+        <label class="check"><input type="checkbox" id="toggle-services" checked> <span class="swatch dot"></span> Сервисы выбранного типа</label>
+        <label class="check"><input type="checkbox" id="toggle-coverage"> <span class="swatch coverage"></span> Покрытие 15 мин</label>
+        <label class="check"><input type="checkbox" id="toggle-iso"> <span class="swatch iso"></span> Изохроны 15 мин</label>
+      </div>
+
+      <div class="subcontrols" id="coverage-options" hidden>
+        <label class="field">Режим покрытия
+          <select id="coverage-mode">
+            <option value="walk">Пешком</option>
+            <option value="intermodal_local_summer">Пешком + 7/81</option>
+          </select>
+        </label>
+        <p class="hint" id="coverage-help"></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Легенда</h2>
+      <div class="legend">
+        <div class="legend-title" id="legend-title">—</div>
+        <div class="legend-gradient" id="legend-gradient"></div>
+        <div class="legend-labels"><span id="legend-min">—</span><span id="legend-mid">—</span><span id="legend-max">—</span></div>
+        <div class="legend-caption" id="legend-caption"></div>
+        <div class="legend-note" id="legend-note"></div>
+      </div>
+    </section>
+
+    <details class="explain-box" open>
+      <summary>Как связаны показатель и слои</summary>
+      <p><b>Цвет квартала</b> — выбранный показатель.</p>
+      <p><b>Линии</b> — выбранная сеть.</p>
+      <p><b>Зелёная заливка</b> — покрытие, <b>жёлтая</b> — изохроны.</p>
+      <p><b>Точки</b> — сервисы выбранного типа.</p>
+      <p>Цвет кварталов считается пешком; сеть на карте — отдельный слой и не меняет расчёт.</p>
+    </details>
+
+    <p class="note">В предложении население Ивангорода увеличилось, поэтому сравниваются % и п.п., а не абсолютные числа.</p>
   </aside>
+
+  <div id="map">
+    <span id="status">Загрузка…</span>
+  </div>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-const METRICS = {
-  school_share_15min: {label: "Школа, 15 мин", type: "share"},
-  kindergarten_share_15min: {label: "Детский сад, 15 мин", type: "share"},
-  polyclinic_share_15min: {label: "Поликлиника, 15 мин", type: "share"},
-  hospital_share_15min: {label: "Больница, 15 мин", type: "share"},
-  pharmacy_share_15min: {label: "Аптека, 15 мин", type: "share"},
-  supermarket_share_15min: {label: "Супермаркет, 15 мин", type: "share"},
-  park_share_15min: {label: "Парк, 15 мин", type: "share"},
-  bus_stop_share_15min: {label: "Остановка, 15 мин", type: "share"},
-  education_share_15min: {label: "Образование, 15 мин", type: "share"},
-  healthcare_share_15min: {label: "Здравоохранение, 15 мин", type: "share"},
-  social_sphere_share_15min: {label: "Социальная сфера, 15 мин", type: "share"},
-  retail_share_15min: {label: "Торговля, 15 мин", type: "share"},
-  recreation_share_15min: {label: "Рекреация, 15 мин", type: "share"},
-  transport_share_15min: {label: "Транспорт, 15 мин", type: "share"},
-  service_access_any_min: {label: "Ближайший любой сервис, мин", type: "time"},
-  provision_strong: {label: "Обеспеченность школами", type: "share"},
-  kindergarten_provision_strong: {label: "Обеспеченность детсадами", type: "share"},
-  population: {label: "Население, чел.", type: "count"}
+const SERVICES = {
+  school: {
+    label: "Школа",
+    group: "education",
+    kind: "object",
+    note: "школы"
+  },
+  kindergarten: {
+    label: "Детский сад",
+    group: "education",
+    kind: "object",
+    note: "детские сады"
+  },
+  polyclinic: {
+    label: "Поликлиника",
+    group: "healthcare",
+    kind: "object",
+    note: "поликлиники"
+  },
+  hospital: {
+    label: "Больница",
+    group: "healthcare",
+    kind: "object",
+    note: "больницы"
+  },
+  pharmacy: {
+    label: "Аптека",
+    group: "healthcare",
+    kind: "object",
+    note: "аптеки"
+  },
+  supermarket: {
+    label: "Супермаркет",
+    group: "retail",
+    kind: "object",
+    note: "супермаркеты"
+  },
+  park: {
+    label: "Парк",
+    group: "recreation",
+    kind: "object",
+    note: "парки"
+  },
+  bus_stop: {
+    label: "Остановка",
+    group: "transport",
+    kind: "object",
+    note: "остановки"
+  },
+  education: {
+    label: "Образование",
+    group: "education",
+    kind: "group",
+    note: "школы, детсады, колледжи, вузы, дополнительное образование"
+  },
+  healthcare: {
+    label: "Здравоохранение",
+    group: "healthcare",
+    kind: "group",
+    note: "поликлиники, больницы, аптеки, стоматологии, скорая помощь"
+  },
+  social_sphere: {
+    label: "Социальная сфера",
+    group: "social_sphere",
+    kind: "group",
+    note: "учреждения социальной поддержки"
+  },
+  retail: {
+    label: "Торговля",
+    group: "retail",
+    kind: "group",
+    note: "магазины, рынки, торговые центры"
+  },
+  recreation: {
+    label: "Отдых и спорт",
+    group: "recreation",
+    kind: "group",
+    note: "парки, набережные, спортплощадки, пляжи"
+  },
+  transport: {
+    label: "Транспорт",
+    group: "transport",
+    kind: "group",
+    note: "остановки, вокзалы, парковки, АЗС"
+  }
+};
+
+const SERVICE_GROUPS = {
+  education: "Образование",
+  healthcare: "Здравоохранение",
+  social_sphere: "Социальная сфера",
+  retail: "Торговля",
+  recreation: "Отдых и спорт",
+  transport: "Транспорт"
+};
+
+const SERVICE_ORDER = [
+  { label: "Конкретный объект", keys: ["school", "kindergarten", "polyclinic", "hospital", "pharmacy", "supermarket", "park", "bus_stop"] },
+  { label: "Группа объектов", keys: ["education", "healthcare", "social_sphere", "retail", "recreation", "transport"] }
+];
+
+const MEASURES = {
+  share: { label: "Доля жителей в 15 мин", type: "share" },
+  time: { label: "Время до ближайшего, мин", type: "time" },
+  count: { label: "Объектов в 15 мин", type: "count" }
 };
 
 const state = {
   scenario: "baseline",
-  metric: "school_share_15min",
-  coverageGroup: "education",
-  coverageMode: "walk",
-  services: true,
+  service: "school",
+  measure: "share",
+  network: "walk",
   coverage: false,
   iso: false,
+  coverageMode: "walk",
   blocks: null,
   servicesData: null,
-  requestId: 0
+  requestId: 0,
+  coverageRequestId: 0,
+  isoRequestId: 0,
+  networkRequestId: 0,
+  metricMax: 1
 };
 
-const map = L.map("map", {zoomControl: true}).setView([59.374, 28.205], 12);
+const map = L.map("map", { zoomControl: true }).setView([59.374, 28.205], 12);
+
+map.createPane("blocksPane").style.zIndex = 410;
+map.createPane("coveragePane").style.zIndex = 420;
+map.createPane("isoPane").style.zIndex = 430;
+map.createPane("networkPane").style.zIndex = 440;
+map.createPane("stopsPane").style.zIndex = 450;
+map.createPane("servicesPane").style.zIndex = 460;
+
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
   attribution: "&copy; OpenStreetMap contributors"
 }).addTo(map);
-L.control.scale({metric: true, imperial: false}).addTo(map);
+L.control.scale({ metric: true, imperial: false }).addTo(map);
 
-const blocksLayer = L.geoJSON(null, {style: styleFeature, onEachFeature: popupBlock}).addTo(map);
-const servicesLayer = L.geoJSON(null, {
+const blocksLayer = L.geoJSON(null, {
+  pane: "blocksPane",
+  style: styleBlock,
+  onEachFeature: popupBlock
+}).addTo(map);
+
+const coverageLayer = L.geoJSON(null, {
+  pane: "coveragePane",
+  style: { color: "#2f7d63", weight: 0.8, fillColor: "#4fa68d", fillOpacity: 0.16 }
+}).addTo(map);
+
+const isoLayer = L.geoJSON(null, {
+  pane: "isoPane",
+  style: { color: "#b08a2e", weight: 0.45, fillColor: "#f2cf6b", fillOpacity: 0.035 }
+}).addTo(map);
+
+const networkLayer = L.geoJSON(null, {
+  pane: "networkPane",
+  style: styleNetwork,
+  onEachFeature: popupNetwork
+}).addTo(map);
+
+const stopsLayer = L.geoJSON(null, {
+  pane: "stopsPane",
   pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
-    radius: 4,
+    radius: 3.5,
+    color: "#ffffff",
+    weight: 1,
+    fillColor: "#d97706",
+    fillOpacity: 0.95
+  }),
+  onEachFeature: popupStop
+}).addTo(map);
+
+const servicesLayer = L.geoJSON(null, {
+  pane: "servicesPane",
+  pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
+    radius: 4.2,
     color: "#ffffff",
     weight: 1,
     fillColor: feature.properties.service_sphere === "social" ? "#1f78b4" : "#e67e22",
@@ -237,12 +496,6 @@ const servicesLayer = L.geoJSON(null, {
   }),
   onEachFeature: popupService
 }).addTo(map);
-const coverageLayer = L.geoJSON(null, {
-  style: {color: "#1f6f5c", weight: 1.2, fillColor: "#4fa68d", fillOpacity: 0.18}
-});
-const isoLayer = L.geoJSON(null, {
-  style: {color: "#b08a2e", weight: 0.7, fillColor: "#f2cf6b", fillOpacity: 0.08}
-});
 
 function $(id) { return document.getElementById(id); }
 function numeric(value) {
@@ -258,6 +511,74 @@ function formatValue(value, type) {
   if (type === "time") return formatMin(value);
   return formatCount(value);
 }
+function setStatus(text) {
+  const el = $("status");
+  if (el) el.textContent = text || "";
+}
+
+function fillServiceSelect() {
+  const select = $("service");
+  for (const group of SERVICE_ORDER) {
+    const optgroup = document.createElement("optgroup");
+    optgroup.label = group.label;
+    for (const key of group.keys) {
+      const option = document.createElement("option");
+      option.value = key;
+      option.textContent = SERVICES[key].label;
+      optgroup.appendChild(option);
+    }
+    select.appendChild(optgroup);
+  }
+  select.value = state.service;
+}
+
+function serviceInfo() {
+  return SERVICES[state.service];
+}
+
+function metricConfig() {
+  const measure = MEASURES[state.measure];
+  const field = state.measure === "share"
+    ? `${state.service}_share_15min`
+    : state.measure === "time"
+      ? `service_access_${state.service}_min`
+      : `${state.service}_service_count_15min`;
+  return { ...measure, field };
+}
+
+function metricTitle() {
+  const service = serviceInfo();
+  if (state.measure === "share") return `${service.label}: доля в 15 мин`;
+  if (state.measure === "time") return `${service.label}: время до ближайшего`;
+  return `${service.label}: объектов в 15 мин`;
+}
+
+function metricDescription() {
+  const service = serviceInfo();
+  const groupLabel = SERVICE_GROUPS[service.group] || service.group;
+  let serviceText;
+  if (service.kind === "group") {
+    serviceText = `Группа «${service.label}»: ${service.note}. Доступность считается, если доступен хотя бы один объект группы.`;
+  } else {
+    serviceText = `Конкретный объект: ${service.note}. Это не вся группа «${groupLabel}», а только этот тип.`;
+  }
+  let measureText;
+  if (state.measure === "share") {
+    measureText = service.kind === "group"
+      ? "Доля жителей квартала, для которых хотя бы один объект группы доступен за 15 минут пешком."
+      : "Доля жителей квартала, для которых этот объект доступен за 15 минут пешком. Считается по жилым зданиям.";
+  } else if (state.measure === "time") {
+    measureText = service.kind === "group"
+      ? "Время от центра квартала до ближайшего объекта группы. Меньше — лучше."
+      : "Время от центра квартала до ближайшего объекта. Меньше — лучше.";
+  } else {
+    measureText = service.kind === "group"
+      ? "Сколько объектов группы доступно из центра квартала за 15 минут."
+      : "Сколько таких объектов доступно из центра квартала за 15 минут.";
+  }
+  $("metric-explain").innerHTML = `<b>${serviceText}</b><br>${measureText}`;
+}
+
 function colorFor(value, type) {
   if (value == null) return "#d9d9d9";
   let hue;
@@ -266,55 +587,262 @@ function colorFor(value, type) {
   } else if (type === "time") {
     hue = (1 - Math.max(0, Math.min(1, value / 30))) * 120;
   } else {
-    const max = state.populationMax || 1600;
+    const max = Math.max(1, state.metricMax || 1);
     hue = Math.max(0, Math.min(1, value / max)) * 120;
   }
   return `hsl(${hue.toFixed(1)}, 68%, 52%)`;
 }
-function styleFeature(feature) {
-  const type = METRICS[state.metric]?.type || "share";
-  const value = numeric(feature.properties[state.metric]);
+
+function styleBlock(feature) {
+  const metric = metricConfig();
+  const value = numeric(feature.properties[metric.field]);
+  const population = numeric(feature.properties.population) || 0;
+  const fillOpacity = metric.type === "share"
+    ? population >= 500 ? 0.82 : population >= 50 ? 0.68 : 0.45
+    : 0.75;
   return {
     color: "#fffdf8",
     weight: 0.45,
     opacity: 0.9,
-    fillColor: colorFor(value, type),
-    fillOpacity: 0.82
+    fillColor: colorFor(value, metric.type),
+    fillOpacity
   };
 }
-function popupBlock(feature) {
+
+function styleNetwork(feature) {
+  const p = feature.properties || {};
+  if (p.network === "pt" || p.type === "bus") {
+    const color = p.route === "7" ? "#d97706" : p.route === "81" ? "#7c3aed" : "#be185d";
+    return { color, weight: 2.8, opacity: 0.9 };
+  }
+  return { color: "#1d4ed8", weight: 1.35, opacity: 0.52 };
+}
+
+function popupBlock(feature, layer) {
   const p = feature.properties;
-  const metric = METRICS[state.metric] || {label: state.metric, type: "share"};
-  const value = formatValue(numeric(p[state.metric]), metric.type);
+  const metric = metricConfig();
+  const value = formatValue(numeric(p[metric.field]), metric.type);
   const rows = [
     `<div class="popup-title">Квартал ${p.block_id}</div>`,
     `<span class="pill">${state.scenario === "baseline" ? "Базовый сценарий" : "Предложение"}</span>`,
     `<div>Население: <b>${formatCount(numeric(p.population))}</b></div>`,
-    `<div>${metric.label}: <b>${value}</b></div>`,
-    `<div>Школа: ${formatPct(numeric(p.school_share_15min))}</div>`,
-    `<div>Поликлиника: ${formatPct(numeric(p.polyclinic_share_15min))}</div>`,
-    `<div>Больница: ${formatPct(numeric(p.hospital_share_15min))}</div>`,
-    `<div>Супермаркет: ${formatPct(numeric(p.supermarket_share_15min))}</div>`,
-    `<div>Парк: ${formatPct(numeric(p.park_share_15min))}</div>`,
-    `<div>Ближайший сервис: ${formatMin(numeric(p.service_access_any_min))}</div>`,
+    `<div>${metricTitle()}: <b>${value}</b></div>`,
+    `<div>Ближайший любой сервис: ${formatMin(numeric(p.service_access_any_min))}</div>`,
     `<div>Обеспеченность школами: ${formatPct(numeric(p.provision_strong))}</div>`
   ];
-  return rows.join("");
+  layer.bindPopup(rows.join(""));
 }
-function popupService(feature) {
+
+function popupService(feature, layer) {
   const p = feature.properties;
-  return `<div class="popup-title">${p.service_label || p.service_type}</div>` +
+  layer.bindPopup(
+    `<div class="popup-title">${p.service_label || p.service_type}</div>` +
     `<div>Тип: ${p.service_type}</div>` +
-    `<div>Группа: ${p.service_group || p.service_group_slug}</div>`;
+    `<div>Группа: ${p.service_group || p.service_group_slug}</div>`
+  );
+}
+
+function popupNetwork(feature, layer) {
+  const p = feature.properties || {};
+  if (p.network === "pt" || p.type === "bus") {
+    layer.bindPopup(`<div class="popup-title">Маршрут ${p.route || p.route_id}</div><div>Транспортный граф 7/81</div>`);
+  }
+}
+
+function popupStop(feature, layer) {
+  const p = feature.properties || {};
+  layer.bindPopup(`<div class="popup-title">${p.name || "Остановка"}</div><div>Остановка 7/81</div>`);
 }
 
 async function fetchJSON(url) {
-  const response = await fetch(url, {cache: "no-cache"});
+  const response = await fetch(url, { cache: "no-cache" });
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   return response.json();
 }
 
-function setStatus(text) { $("status").textContent = text || ""; }
+function serviceMatches(properties) {
+  const service = serviceInfo();
+  if (!service) return false;
+  if (service.kind === "group") return properties.service_group_slug === service.group;
+  return properties.service_type === state.service;
+}
+
+function updateServiceLayer() {
+  servicesLayer.clearLayers();
+  if (!state.servicesData) return;
+  const features = state.servicesData.features.filter(feature => serviceMatches(feature.properties));
+  servicesLayer.addData({ type: "FeatureCollection", features });
+}
+
+function updateMetric() {
+  if (!state.blocks) return;
+  const metric = metricConfig();
+  const features = state.blocks.features;
+  const values = features
+    .map(feature => numeric(feature.properties[metric.field]))
+    .filter(value => value != null);
+
+  if (metric.type === "count") {
+    state.metricMax = Math.max(1, ...values);
+  } else if (metric.type === "share") {
+    state.metricMax = 1;
+  } else {
+    state.metricMax = 30;
+  }
+
+  blocksLayer.setStyle(styleBlock);
+
+  const population = features.reduce((sum, feature) => sum + (numeric(feature.properties.population) || 0), 0);
+  const populationWithMetric = features.reduce(
+    (sum, feature) => sum + (numeric(feature.properties[metric.field]) != null ? (numeric(feature.properties.population) || 0) : 0),
+    0
+  );
+  let headline = null;
+  if (metric.type === "share") {
+    const weighted = features.reduce((sum, feature) => {
+      const value = numeric(feature.properties[metric.field]);
+      const pop = numeric(feature.properties.population) || 0;
+      return sum + (value == null ? 0 : value * pop);
+    }, 0);
+    headline = populationWithMetric > 0 ? weighted / populationWithMetric : null;
+  } else if (values.length) {
+    values.sort((a, b) => a - b);
+    headline = values[Math.floor(values.length / 2)];
+  }
+
+  $("kpi-population").textContent = formatCount(population);
+  $("kpi-blocks").textContent = formatCount(features.length);
+  $("kpi-services").textContent = formatCount(state.servicesData ? state.servicesData.features.length : null);
+  $("kpi-value").textContent = formatValue(headline, metric.type);
+  $("kpi-label").textContent = metricTitle();
+  $("kpi-value").title = metric.type === "share"
+    ? "Средневзвешенное по населению кварталов"
+    : "Медиана по кварталам";
+
+  $("legend-title").textContent = metricTitle();
+  const max = metric.type === "share" ? 1 : metric.type === "time" ? 30 : state.metricMax;
+  $("legend-min").textContent = formatValue(0, metric.type);
+  $("legend-mid").textContent = formatValue(max / 2, metric.type);
+  $("legend-max").textContent = metric.type === "time" ? "30+" : formatValue(max, metric.type);
+  $("legend-gradient").style.background = metric.type === "time"
+    ? "linear-gradient(90deg, hsl(120,68%,52%), hsl(60,68%,52%), hsl(0,68%,52%))"
+    : "linear-gradient(90deg, hsl(0,68%,52%), hsl(60,68%,52%), hsl(120,68%,52%))";
+  $("legend-caption").textContent = metric.type === "share"
+    ? "Доля жителей квартала"
+    : metric.type === "time"
+      ? "Время от центра квартала, минут"
+      : "Объектов в 15 минутах";
+  $("legend-note").textContent = metric.type === "time"
+    ? "Меньше — лучше"
+    : metric.type === "share"
+      ? "Больше — лучше; бледнее — меньше жителей"
+      : "Больше — лучше";
+}
+
+function updateExplanation() {
+  metricDescription();
+  const network = state.network;
+  const help = network === "walk"
+    ? "Улицы и тропы OSM. Покрытие и изохроны — пешком."
+    : network === "pt"
+      ? "Маршруты автобусов 7 и 81. Покрытие считается отдельным режимом ниже."
+      : network === "intermodal"
+        ? "Пешеходная сеть и маршруты 7/81. Покрытие — пешком + 7/81."
+        : "Сеть можно включить отдельно; цвет кварталов она не меняет.";
+  $("network-help").textContent = help;
+  $("network-legend").hidden = network === "none";
+  document.querySelectorAll("#network-legend .line-key").forEach(item => {
+    item.hidden = network === "walk"
+      ? item.dataset.network !== "walk"
+      : network === "pt"
+        ? item.dataset.network !== "pt"
+        : false;
+  });
+  $("coverage-mode").value = state.coverageMode;
+  const group = serviceInfo().group;
+  const groupLabel = SERVICE_GROUPS[group] || group;
+  $("coverage-help").textContent = serviceInfo().kind === "group"
+    ? `Покрытие: группа «${groupLabel}», все объекты.`
+    : `Покрытие: ${serviceInfo().label}. Показаны зоны только этого типа, не всей группы «${groupLabel}».`;
+}
+
+async function updateCoverage() {
+  const requestId = ++state.coverageRequestId;
+  coverageLayer.clearLayers();
+  if (!state.coverage) return;
+  const service = serviceInfo();
+  const group = service.group;
+  setStatus("Загрузка покрытия…");
+  try {
+    const url = service.kind === "group"
+      ? `output/objectnat/${state.scenario}/${state.coverageMode}/coverage_${group}_dissolved.geojson`
+      : `output/objectnat/${state.scenario}/${state.coverageMode}/coverage_${group}.geojson`;
+    const data = await fetchJSON(url);
+    if (requestId !== state.coverageRequestId) return;
+    let features = data.features || [];
+    if (service.kind === "object") {
+      features = features.filter(feature => feature.properties.service_type === state.service);
+    }
+    if (!features.length) {
+      setStatus("Для этого сервиса нет зоны покрытия");
+      return;
+    }
+    coverageLayer.addData({ type: "FeatureCollection", features });
+    setStatus(service.kind === "group" ? `Покрытие: ${service.label}` : `Покрытие: ${service.label}`);
+  } catch (error) {
+    console.error(error);
+    setStatus("Не удалось загрузить покрытие");
+  }
+}
+
+async function updateIsochrones() {
+  const requestId = ++state.isoRequestId;
+  isoLayer.clearLayers();
+  if (!state.iso) return;
+  setStatus("Загрузка изохрон…");
+  try {
+    const url = `output/objectnat/${state.scenario}/${state.coverageMode}/isochrones_15min_all_blocks.geojson`;
+    const data = await fetchJSON(url);
+    if (requestId !== state.isoRequestId) return;
+    isoLayer.addData(data);
+    setStatus(`Изохроны 15 мин: ${data.features.length} кварталов`);
+  } catch (error) {
+    console.error(error);
+    setStatus("Не удалось загрузить изохроны");
+  }
+}
+
+async function updateNetwork() {
+  const requestId = ++state.networkRequestId;
+  networkLayer.clearLayers();
+  stopsLayer.clearLayers();
+  if (state.network === "none") return;
+  setStatus("Загрузка сети…");
+  const file = state.network === "walk"
+    ? "walk_network.geojson"
+    : state.network === "pt"
+      ? "pt_network.geojson"
+      : "intermodal_network.geojson";
+  try {
+    const data = await fetchJSON(`output/dashboard/networks/${file}`);
+    if (requestId !== state.networkRequestId) return;
+    networkLayer.addData(data);
+    if (state.network !== "walk") {
+      const stops = await fetchJSON("output/dashboard/networks/pt_stops.geojson");
+      if (requestId === state.networkRequestId) stopsLayer.addData(stops);
+    }
+    setStatus(state.network === "walk" ? "Пешеходная сеть" : state.network === "pt" ? "Транспорт 7/81" : "Интермодальная сеть");
+  } catch (error) {
+    console.error(error);
+    setStatus("Не удалось загрузить сеть");
+  }
+}
+
+function updateLayerOptions() {
+  const show = state.coverage || state.iso;
+  $("coverage-options").hidden = !show;
+  if (show) updateExplanation();
+}
 
 async function loadScenario() {
   const requestId = ++state.requestId;
@@ -327,144 +855,96 @@ async function loadScenario() {
   if (requestId !== state.requestId) return;
   state.blocks = blocks;
   state.servicesData = services;
-  state.populationMax = Math.max(
-    1,
-    ...blocks.features.map(f => numeric(f.properties.population) || 0)
-  );
   blocksLayer.clearLayers();
   blocksLayer.addData(blocks);
-  servicesLayer.clearLayers();
-  servicesLayer.addData(services);
-  servicesLayer.setStyle({radius: 4});
-  map.fitBounds(blocksLayer.getBounds(), {padding: [18, 18]});
+  updateServiceLayer();
+  updateMetric();
+  const populated = blocks.features.filter(feature => (numeric(feature.properties.population) || 0) > 0);
+  const boundsSource = populated.length ? { type: "FeatureCollection", features: populated } : blocks;
+  const bounds = L.geoJSON(boundsSource).getBounds();
+  map.fitBounds(bounds, { padding: [24, 24], maxZoom: 15 });
   setStatus(`${blocks.features.length} кварталов, ${services.features.length} сервисов`);
-  updateMetric();
   updateCoverage();
   updateIsochrones();
 }
 
-function updateMetric() {
-  if (!state.blocks) return;
-  const metric = METRICS[state.metric] || {label: state.metric, type: "share"};
-  blocksLayer.setStyle(styleFeature);
-  const features = state.blocks.features;
-  const values = features
-    .map(f => numeric(f.properties[state.metric]))
-    .filter(v => v != null);
-  const population = features.reduce((sum, f) => sum + (numeric(f.properties.population) || 0), 0);
-  const populationWithMetric = features.reduce(
-    (sum, f) => sum + (numeric(f.properties[state.metric]) != null ? (numeric(f.properties.population) || 0) : 0),
-    0
-  );
-  let headline = null;
-  if (metric.type === "share") {
-    const weighted = features.reduce((sum, f) => {
-      const value = numeric(f.properties[state.metric]);
-      const pop = numeric(f.properties.population) || 0;
-      return sum + (value == null ? 0 : value * pop);
-    }, 0);
-    headline = populationWithMetric > 0 ? weighted / populationWithMetric : null;
-  } else if (metric.type === "time") {
-    if (values.length) {
-      values.sort((a, b) => a - b);
-      headline = values[Math.floor(values.length / 2)];
+function setScenario(scenario) {
+  if (state.scenario === scenario) return;
+  state.scenario = scenario;
+  document.querySelectorAll("#scenario-switch button").forEach(button => {
+    button.classList.toggle("active", button.dataset.scenario === scenario);
+  });
+  loadScenario();
+}
+
+function bindEvents() {
+  $("service").addEventListener("change", event => {
+    state.service = event.target.value;
+    updateExplanation();
+    updateServiceLayer();
+    updateMetric();
+    updateCoverage();
+  });
+
+  $("measure").addEventListener("change", event => {
+    state.measure = event.target.value;
+    updateExplanation();
+    updateMetric();
+  });
+
+  $("network").addEventListener("change", event => {
+    state.network = event.target.value;
+    if (state.network === "walk" || state.network === "intermodal") {
+      state.coverageMode = state.network === "walk" ? "walk" : "intermodal_local_summer";
+      $("coverage-mode").value = state.coverageMode;
+      if (state.coverage) updateCoverage();
+      if (state.iso) updateIsochrones();
     }
-  } else {
-    headline = values.reduce((sum, value) => sum + value, 0);
-  }
+    updateExplanation();
+    updateNetwork();
+  });
 
-  $("kpi-population").textContent = formatCount(population);
-  $("kpi-blocks").textContent = formatCount(features.length);
-  $("kpi-services").textContent = formatCount(state.servicesData ? state.servicesData.features.length : null);
-  $("kpi-value").textContent = formatValue(headline, metric.type);
-  $("kpi-label").textContent = metric.label;
-  $("legend-title").textContent = metric.label;
-  const min = metric.type === "share" ? 0 : 0;
-  const max = metric.type === "share" ? 1 : (metric.type === "time" ? 30 : (state.populationMax || 1));
-  $("legend-min").textContent = formatValue(min, metric.type);
-  $("legend-mid").textContent = formatValue(max / 2, metric.type);
-  $("legend-max").textContent = formatValue(max, metric.type);
-  const gradient = metric.type === "time"
-    ? "linear-gradient(90deg, hsl(120,68%,52%), hsl(60,68%,52%), hsl(0,68%,52%))"
-    : "linear-gradient(90deg, hsl(0,68%,52%), hsl(60,68%,52%), hsl(120,68%,52%))";
-  $("legend-gradient").style.background = gradient;
+  $("coverage-mode").addEventListener("change", event => {
+    state.coverageMode = event.target.value;
+    updateExplanation();
+    updateCoverage();
+    updateIsochrones();
+  });
+
+  $("toggle-services").addEventListener("change", event => {
+    servicesLayer.clearLayers();
+    if (event.target.checked) updateServiceLayer();
+  });
+
+  $("toggle-coverage").addEventListener("change", event => {
+    state.coverage = event.target.checked;
+    updateLayerOptions();
+    updateCoverage();
+  });
+
+  $("toggle-iso").addEventListener("change", event => {
+    state.iso = event.target.checked;
+    updateLayerOptions();
+    updateIsochrones();
+  });
+
+  document.querySelectorAll("#scenario-switch button").forEach(button => {
+    button.addEventListener("click", () => setScenario(button.dataset.scenario));
+  });
 }
 
-async function updateCoverage() {
-  coverageLayer.clearLayers();
-  if (!state.coverage) return;
-  const scenario = state.scenario;
-  const mode = state.coverageMode;
-  const group = state.coverageGroup;
-  setStatus("Загрузка покрытия ObjectNat…");
-  try {
-    const data = await fetchJSON(`output/objectnat/${scenario}/${mode}/coverage_${group}_dissolved.geojson`);
-    coverageLayer.addData(data);
-    setStatus(`Покрытие: ${group}, ${mode}`);
-  } catch (error) {
-    console.error(error);
-    setStatus("Нет файла покрытия ObjectNat");
-  }
+function init() {
+  fillServiceSelect();
+  bindEvents();
+  $("network").value = state.network;
+  $("coverage-mode").value = state.coverageMode;
+  updateExplanation();
+  updateLayerOptions();
+  loadScenario();
+  updateNetwork();
 }
 
-async function updateIsochrones() {
-  isoLayer.clearLayers();
-  if (!state.iso) return;
-  const scenario = state.scenario;
-  const mode = state.coverageMode;
-  setStatus("Загрузка изохрон…");
-  try {
-    const data = await fetchJSON(`output/objectnat/${scenario}/${mode}/isochrones_15min_all_blocks.geojson`);
-    isoLayer.addData(data);
-    setStatus(`Изохроны 15 мин: ${data.features.length} кварталов`);
-  } catch (error) {
-    console.error(error);
-    setStatus("Нет файла изохрон");
-  }
-}
-
-async function reloadScenario() {
-  try {
-    await loadScenario();
-  } catch (error) {
-    console.error(error);
-    setStatus(`Ошибка загрузки: ${error.message}`);
-  }
-}
-
-$("scenario").addEventListener("change", (event) => {
-  state.scenario = event.target.value;
-  reloadScenario();
-});
-$("metric").addEventListener("change", (event) => {
-  state.metric = event.target.value;
-  updateMetric();
-});
-$("coverage-group").addEventListener("change", (event) => {
-  state.coverageGroup = event.target.value;
-  updateCoverage();
-});
-$("coverage-mode").addEventListener("change", (event) => {
-  state.coverageMode = event.target.value;
-  updateCoverage();
-  updateIsochrones();
-});
-$("toggle-services").addEventListener("change", (event) => {
-  state.services = event.target.checked;
-  if (state.services) servicesLayer.addTo(map); else map.removeLayer(servicesLayer);
-});
-$("toggle-coverage").addEventListener("change", (event) => {
-  state.coverage = event.target.checked;
-  if (state.coverage) coverageLayer.addTo(map); else map.removeLayer(coverageLayer);
-  updateCoverage();
-});
-$("toggle-iso").addEventListener("change", (event) => {
-  state.iso = event.target.checked;
-  if (state.iso) isoLayer.addTo(map); else map.removeLayer(isoLayer);
-  updateIsochrones();
-});
-
-reloadScenario();
+init();
 </script>
 </body>
 </html>

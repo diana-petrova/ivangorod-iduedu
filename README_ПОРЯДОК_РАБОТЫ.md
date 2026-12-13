@@ -38,7 +38,7 @@
 | Матрицы | пешие и автомобильные квартал ↔ квартал для обоих сценариев |
 | ObjectNat | покрытие 15 минут по 6 группам; изохроны от всех кварталов и 15 ключевых |
 | Сравнение | таблицы, карты, пространственный crosswalk, отчёт |
-| Дашборд | `dashboard.html` с переключением сценария, показателя и слоёв ObjectNat |
+| Дашборд | `dashboard.html` с переключением сценария, показателя, сетей, покрытия и изохрон |
 
 Ключевые доли населения в 15-минутной пешей доступности:
 
@@ -72,12 +72,13 @@ Ivangorod_IDUEDU\
 │  ├─ networks\                   сводка графов
 │  ├─ accessibility\              доступность зданий/кварталов, матрицы
 │  ├─ objectnat\                  покрытие и изохроны
-│  ├─ dashboard\                  blocks_metrics.geojson/csv
+│  ├─ dashboard\                  blocks_metrics.geojson/csv, networks/ для карты
 │  └─ comparison\                 таблицы, crosswalk, карты, отчёт
 ├─ src\
 │  ├─ prepare_scenarios.py
 │  ├─ gtfs_utils.py
 │  ├─ build_networks.py
+│  ├─ export_dashboard_networks.py
 │  ├─ compute_accessibility.py
 │  ├─ compute_block_access.py
 │  ├─ compute_objectnat.py
@@ -124,6 +125,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe .\src\prepare_scenarios.py
 .\.venv\Scripts\python.exe .\src\gtfs_utils.py
 .\.venv\Scripts\python.exe .\src\build_networks.py
+.\.venv\Scripts\python.exe .\src\export_dashboard_networks.py
 .\.venv\Scripts\python.exe .\src\compute_accessibility.py --all
 .\.venv\Scripts\python.exe .\src\compute_block_access.py --all
 .\.venv\Scripts\python.exe .\src\compute_objectnat.py
@@ -156,8 +158,6 @@ python -m venv .venv
 - Зимняя проверка: **7**, `2026-12-14` (81 зимой не работает).
 - Отдельный слой: **7 + 81 + 51 + 51A**, лето.
 - **842** и электричка — внешние, в городскую сеть не входят.
-- Время ОТ — по расписанию GTFS; расстояние ОТ приблизительное, потому что
-  `shapes.txt` схематичные.
 
 ### 4.3. Пешая и автомобильная сеть
 
@@ -236,11 +236,10 @@ python -m venv .venv
 - базовый сценарий: **9 635 чел.**;
 - предложение: **17 296 чел.**;
 - население в границах: около **9,5 тыс. чел.**;
-- сумма `population_rosstat` в предложении аномально велика.
+- в предложении население Ивангорода увеличилось.
 
 Население **не нормализовано**. Доли считаются по населению сценария,
-поэтому абсолютные значения покрытого населения предложения нельзя сравнивать
-с базовым сценарием. Для сравнения используйте проценты и Δ в п.п.
+поэтому сравниваются % и п.п., а не абсолютные числа.
 
 ---
 
@@ -263,9 +262,8 @@ python -m venv .venv
 
 ## 8. Ограничения
 
-- В предложении население аномально завышено; абсолютные значения покрытого
-  населения несопоставимы.
-- Время ОТ зависит от расписания и схематичной геометрии `shapes.txt`.
+- В предложении население Ивангорода увеличилось; сравниваются % и п.п.,
+  а не абсолютные значения покрытого населения.
 - Автомобильный граф не используется для изохрон сервисов.
 - ObjectNat-покрытие чувствительно к буферу и подходу к сети; параметры
   зафиксированы в `output/objectnat/objectnat_summary.md`.
