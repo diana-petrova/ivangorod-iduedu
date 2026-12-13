@@ -1,0 +1,41 @@
+{
+  "built_at_utc": "2026-12-13T09:50:58+00:00",
+  "source": "osm",
+  "graph_type": "walk",
+  "crs": "EPSG:32635",
+  "nodes": 1416,
+  "edges": 1873,
+  "is_directed": false,
+  "is_multigraph": true,
+  "bounds_epsg32635": [
+    565903.393212,
+    6574873.859374,
+    573874.552745,
+    6589204.600338
+  ],
+  "walk_speed_kmh": 5.0,
+  "stats": {
+    "node_count": 1416.0,
+    "edge_count": 1873.0,
+    "street_count": 1873.0,
+    "street_length_total": 169444.8333,
+    "street_length_mean": 90.4671,
+    "streets_per_node_mean": 2.6455,
+    "dead_end_count": 275.0,
+    "dead_end_share": 0.1942,
+    "intersection_count": 1025.0,
+    "intersection_4way_share": 0.1571,
+    "circuity_mean": 1.0455,
+    "self_loop_share": 0.0021,
+    "parallel_street_share": 0.0149,
+    "component_count": 1.0,
+    "largest_component_share": 1.0,
+    "beta_index": 1.3227,
+    "gamma_index": 0.4415,
+    "cyclomatic_number": 458.0,
+    "meshedness": 0.162,
+    "orientation_entropy": 3.3689,
+    "orientation_order": 0.1858,
+    "speed_mean_kmh": 5.0
+  }
+}

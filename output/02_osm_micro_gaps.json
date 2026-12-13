@@ -1,0 +1,40 @@
+{
+  "checked_at_utc": "2026-12-13T09:45:52+00:00",
+  "queries": {
+    "crossings": {
+      "label": "Переходы (highway=crossing)",
+      "features": 17,
+      "geometry_types": {
+        "Point": 17
+      }
+    },
+    "entrances": {
+      "label": "Входы в здания (entrance=*)",
+      "features": 14,
+      "geometry_types": {
+        "Point": 14
+      }
+    },
+    "barriers": {
+      "label": "Барьеры (barrier=*)",
+      "features": 237,
+      "geometry_types": {
+        "LineString": 148,
+        "Point": 78,
+        "Polygon": 11
+      },
+      "length_km": 27.46
+    },
+    "sidewalks": {
+      "label": "Линейные объекты с тегом sidewalk",
+      "features": 2,
+      "geometry_types": {
+        "LineString": 2
+      },
+      "sidewalk_values": {
+        "no": 2
+      },
+      "length_km": 0.51
+    }
+  }
+}

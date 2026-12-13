@@ -1,0 +1,5567 @@
+{
+  "source": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\inbox\\ivangorod_export_2026-10-20.zip",
+  "extracted_to": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\data\\raw\\ivangorod_export_2026-10-20",
+  "layer_count": 106,
+  "error_count": 0,
+  "roles": {
+    "blocks": 1,
+    "boundary": 1,
+    "building": 1,
+    "landuse": 1,
+    "railways": 1,
+    "river": 1,
+    "roads": 1,
+    "water": 1,
+    "proposal": 27,
+    "service": 71
+  },
+  "crs_counts": {
+    "EPSG:32635": 1,
+    "EPSG:4326": 104,
+    "EPSG:3857": 1
+  },
+  "boundary": {
+    "layer": "Ивангородское городское поселение\\boundary.geojson",
+    "features": 1,
+    "area_km2": 68.8,
+    "population": 9553.0,
+    "columns": [
+      "name",
+      "population",
+      "geometry"
+    ]
+  },
+  "buildings": {
+    "features": 1082,
+    "population_sum": 9635.0,
+    "living_area_sum": 322340.0,
+    "footprint_area_sum": 398972.4,
+    "build_floor_area_sum": 693359.0,
+    "is_living_sum": 485.0,
+    "floors_non_null": 1082,
+    "floors_min": 1.0,
+    "floors_median": 1.0,
+    "floors_max": 10.0
+  },
+  "blocks": {
+    "features": 129,
+    "area_km2": 53.5796,
+    "fid_present": true,
+    "fid_unique": 49,
+    "coverage_of_boundary_pct": 77.9
+  },
+  "roads": {
+    "features": 414,
+    "length_km": 124.72,
+    "classes": {
+      "местная": 397,
+      "федеральная": 17
+    },
+    "columns": [
+      "highway_type",
+      "highway_type_id",
+      "geometry"
+    ],
+    "length_km_within_boundary": 124.72
+  },
+  "services": {
+    "layers": 71,
+    "features": 281,
+    "items": [
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\substation.geojson",
+        "features": 23,
+        "capacity_sum": null,
+        "service_names": [
+          "трансформаторная подстанция"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\cell_tower.geojson",
+        "features": 20,
+        "capacity_sum": null,
+        "service_names": [
+          "вышка связи"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\forest.geojson",
+        "features": 18,
+        "capacity_sum": null,
+        "service_names": [
+          "лес"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\outpost.geojson",
+        "features": 16,
+        "capacity_sum": null,
+        "service_names": [
+          "пункт выдачи"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\bus_stop.geojson",
+        "features": 15,
+        "capacity_sum": null,
+        "service_names": [
+          "остановка наземного общественного транспорта"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\farmland.geojson",
+        "features": 13,
+        "capacity_sum": null,
+        "service_names": [
+          "сельскохозяйственное поле"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\historic.geojson",
+        "features": 13,
+        "capacity_sum": null,
+        "service_names": [
+          "памятник"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\pharmacy.geojson",
+        "features": 9,
+        "capacity_sum": null,
+        "service_names": [
+          "аптека"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\pitch.geojson",
+        "features": 9,
+        "capacity_sum": null,
+        "service_names": [
+          "спортивная площадка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\convenience.geojson",
+        "features": 8,
+        "capacity_sum": null,
+        "service_names": []
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\parking.geojson",
+        "features": 7,
+        "capacity_sum": null,
+        "service_names": [
+          "парковка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\stadium.geojson",
+        "features": 7,
+        "capacity_sum": null,
+        "service_names": [
+          "стадион"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\supermarket.geojson",
+        "features": 7,
+        "capacity_sum": null,
+        "service_names": [
+          "супермаркет"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\clothes.geojson",
+        "features": 6,
+        "capacity_sum": null,
+        "service_names": [
+          "одежда и обувь"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\fuel.geojson",
+        "features": 6,
+        "capacity_sum": null,
+        "service_names": [
+          "автозаправочная станция"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\cafe.geojson",
+        "features": 5,
+        "capacity_sum": null,
+        "service_names": [
+          "кафе"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\beach.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "пляж"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\beauty.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "салон красоты"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\construction.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "объект строительной промышленности "
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\hotel.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "гостиница"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\household.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "бытовые услуги"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\houseware.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "хозяйственные товары"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\park.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "парк"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\religion.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "религиозный объект"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\extra_education.geojson",
+        "features": 3,
+        "capacity_sum": null,
+        "service_names": [
+          "дополнительное образование детей (языковая, искусств,спортивная школы)"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\hairdresser.geojson",
+        "features": 3,
+        "capacity_sum": null,
+        "service_names": [
+          "парикмахерская"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\kindergarten.geojson",
+        "features": 3,
+        "capacity_sum": 542.0,
+        "service_names": [
+          "детский сад"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\museum.geojson",
+        "features": 3,
+        "capacity_sum": null,
+        "service_names": [
+          "музей"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\playground.geojson",
+        "features": 3,
+        "capacity_sum": null,
+        "service_names": [
+          "детская площадка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\bank.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "отделение банка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\boilerhouse.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "котельная"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\dentist.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "стоматологическая клиника"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\food_industry.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "объект пищевой промышленности"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\hospital.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "больница"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\hostel.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "хостел"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\mall.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "торгово-развлекательный центр"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\polyclinic.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "поликлиника",
+          "поликлиника детская"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\post_office.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "почтовое отделение"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\school.geojson",
+        "features": 2,
+        "capacity_sum": 1080.0,
+        "service_names": [
+          "школа"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\bakery.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "булочная"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\bar.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "бар"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\cemetery.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "кладбище"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\chemical.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "объект химической промышленности"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\college.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "учреждения среднего профессионального образования"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\community_centre.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "дворец культуры"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\electronic.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "бытовая техника"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\embankment.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "набережная"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\emergency.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "станция скорой медицинской помощи"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\engineering.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "объект машиностроения"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\fire_station.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "пожарная часть"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\hydroelectric_pp.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "гидроэлектростанция"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\lawyer.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "юридические услуги"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\library.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "библиотека"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\light_industry.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "объект легкой промышленности"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\marketplace.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "рынок"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\mfz.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "многофункциональный центр предоставления государственных и муниципальных услуг"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\orphanage.geojson",
+        "features": 1,
+        "capacity_sum": 56.0,
+        "service_names": [
+          "детский дом-интернат"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\police.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "полицейский участок"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\pumping_station.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "насосная станция"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\recruitment.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "многофункциональный центр предоставления государственных и муниципальных услуг"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\rehabilitation.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "реабилитационный сервис"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\restaurant.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "ресторан"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\sport_centre.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "спортивный зал"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\swimming_pool.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "бассейн"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\train_building.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "железнодорожный вокзал"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\train_station.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "железнодорожная станция"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\university.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "учреждения высшего профессионального образования"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\veterinary.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "ветеринарная клиника"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\wastewater_plant.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "очистное сооружение"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\water_works.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "водозаборное сооружение"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\сервисы\\women_clinic.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "женская консультация"
+        ]
+      }
+    ]
+  },
+  "proposals": {
+    "layers": 27,
+    "features": 233,
+    "items": [
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\roads.geojson",
+        "features": 55,
+        "capacity_sum": null,
+        "service_names": []
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\blocks.geojson",
+        "features": 53,
+        "capacity_sum": null,
+        "service_names": []
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\landuse.geojson",
+        "features": 22,
+        "capacity_sum": null,
+        "service_names": []
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\bus_stop.geojson",
+        "features": 15,
+        "capacity_sum": null,
+        "service_names": [
+          "остановка наземного общественного транспорта"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\convenience.geojson",
+        "features": 12,
+        "capacity_sum": null,
+        "service_names": []
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\pharmacy.geojson",
+        "features": 12,
+        "capacity_sum": null,
+        "service_names": [
+          "аптека"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\cafe.geojson",
+        "features": 10,
+        "capacity_sum": null,
+        "service_names": [
+          "кафе"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\pitch.geojson",
+        "features": 9,
+        "capacity_sum": null,
+        "service_names": [
+          "спортивная площадка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\supermarket.geojson",
+        "features": 7,
+        "capacity_sum": null,
+        "service_names": [
+          "супермаркет"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\beauty.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "салон красоты"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\hotel.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "гостиница"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\houseware.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "хозяйственные товары"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\playground.geojson",
+        "features": 4,
+        "capacity_sum": null,
+        "service_names": [
+          "детская площадка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\bakery.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "булочная"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\bank.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "отделение банка"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\bar.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "бар"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\embankment.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "набережная"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\kindergarten.geojson",
+        "features": 2,
+        "capacity_sum": 400.0,
+        "service_names": [
+          "kindergarden",
+          "Детский сад"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\mall.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "торгово-развлекательный центр"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\park.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "park",
+          "парк"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\polyclinic.geojson",
+        "features": 2,
+        "capacity_sum": null,
+        "service_names": [
+          "Поликлиника",
+          "Поликлиника детская"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\camp.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "camp"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\electronics_industry.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "объект электроники и высоких технологий"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\light_industry.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "объект легкой промышленности"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\museum.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "музей"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\school.geojson",
+        "features": 1,
+        "capacity_sum": 200.0,
+        "service_names": [
+          "Школа"
+        ]
+      },
+      {
+        "layer": "Ивангородское городское поселение\\предложение\\university.geojson",
+        "features": 1,
+        "capacity_sum": null,
+        "service_names": [
+          "university"
+        ]
+      }
+    ]
+  },
+  "landuse": {
+    "features": 471,
+    "area_km2": 68.8309,
+    "by_function_km2": {
+      "Леса": 41.6259,
+      "Акватории": 15.0882,
+      "СНТ": 3.1019,
+      "Транспортная инфраструктура": 1.956,
+      "Зоны с/х использования": 1.4308,
+      "Индивидуальные жилые дома": 1.1495,
+      "Производственные зоны": 0.8199,
+      "Озеленённые территории общего пользования": 0.659,
+      "Зона природных ландшафтов": 0.6581,
+      "Сренеэтажные жилые дома": 0.5782,
+      "Малоэтажные многоквартирные дома": 0.4603,
+      "Инженерная инфраструктура": 0.2743,
+      "Многофункциональная общественно-деловая зона": 0.247,
+      "Специализированная общественная застройка": 0.2356,
+      "Коммунально-складская зона": 0.1631
+    }
+  },
+  "water_rail": {
+    "water_features": 5,
+    "water_area_km2": 14.1302,
+    "river_features": 2,
+    "river_area_km2": 0.9944,
+    "railway_features": 29,
+    "railway_length_km": 20.11
+  },
+  "layers": [
+    {
+      "file": "Ивангородское городское поселение\\blocks.geojson",
+      "stem": "blocks",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "blocks",
+      "features": 129,
+      "crs": "EPSG:32635",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        565175.027544,
+        6574379.87419,
+        574304.082349,
+        6589811.343454
+      ],
+      "columns": [
+        "FID",
+        "geometry"
+      ],
+      "dtypes": {
+        "FID": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "FID": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "FID": "21"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\boundary.geojson",
+      "stem": "boundary",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "boundary",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.149163,
+        59.296075,
+        28.304911,
+        59.441566
+      ],
+      "columns": [
+        "name",
+        "population",
+        "geometry"
+      ],
+      "dtypes": {
+        "name": "str",
+        "population": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "name": 0,
+        "population": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "name": "Ивангородское городское поселение",
+        "population": "9553"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\building.geojson",
+      "stem": "building",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "building",
+      "features": 1082,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.174966,
+        59.351396,
+        28.243319,
+        59.407566
+      ],
+      "columns": [
+        "Is_living",
+        "address",
+        "number_of_floors",
+        "population_rosstat",
+        "footprint_area",
+        "living_area",
+        "non_living_area",
+        "population",
+        "build_floor_area",
+        "geometry"
+      ],
+      "dtypes": {
+        "Is_living": "int32",
+        "address": "str",
+        "number_of_floors": "int32",
+        "population_rosstat": "int32",
+        "footprint_area": "float64",
+        "living_area": "float64",
+        "non_living_area": "float64",
+        "population": "int32",
+        "build_floor_area": "float64",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "Is_living": 0,
+        "address": 1063,
+        "number_of_floors": 0,
+        "population_rosstat": 0,
+        "footprint_area": 0,
+        "living_area": 0,
+        "non_living_area": 0,
+        "population": 0,
+        "build_floor_area": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "Is_living": "1",
+        "address": "Федюнинского улица, 5, Ивангород, Кингисеппский район, Ленинградская область, 188450",
+        "number_of_floors": "5",
+        "population_rosstat": "9553",
+        "footprint_area": "1663.387",
+        "living_area": "6653.55",
+        "non_living_area": "1663.385",
+        "population": "195",
+        "build_floor_area": "8316.935"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\landuse.geojson",
+      "stem": "landuse",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "landuse",
+      "features": 471,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.149163,
+        59.296075,
+        28.304911,
+        59.441566
+      ],
+      "columns": [
+        "CLASSID",
+        "function",
+        "geometry"
+      ],
+      "dtypes": {
+        "CLASSID": "int32",
+        "function": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "CLASSID": 0,
+        "function": 5,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "CLASSID": "701010401",
+        "function": "Производственные зоны"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\railways.geojson",
+      "stem": "railways",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "railways",
+      "features": 29,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiLineString"
+      ],
+      "bounds": [
+        28.206488,
+        59.364452,
+        28.270632,
+        59.369249
+      ],
+      "columns": [
+        "id",
+        "@id",
+        "branch",
+        "bridge",
+        "construction:electrified",
+        "construction:frequency",
+        "construction:voltage",
+        "electrified",
+        "gauge",
+        "layer",
+        "loading_gauge",
+        "maxspeed",
+        "maxspeed:freight",
+        "operator",
+        "passenger_lines",
+        "proposed:electrified",
+        "proposed:frequency",
+        "proposed:voltage",
+        "railway",
+        "railway:alsn",
+        "railway:traffic_mode",
+        "railway:train_protection",
+        "ref",
+        "service",
+        "source",
+        "tunnel",
+        "usage",
+        "geometry"
+      ],
+      "dtypes": {
+        "id": "str",
+        "@id": "str",
+        "branch": "str",
+        "bridge": "str",
+        "construction:electrified": "object",
+        "construction:frequency": "object",
+        "construction:voltage": "object",
+        "electrified": "str",
+        "gauge": "str",
+        "layer": "str",
+        "loading_gauge": "object",
+        "maxspeed": "object",
+        "maxspeed:freight": "object",
+        "operator": "str",
+        "passenger_lines": "str",
+        "proposed:electrified": "str",
+        "proposed:frequency": "str",
+        "proposed:voltage": "str",
+        "railway": "str",
+        "railway:alsn": "object",
+        "railway:traffic_mode": "str",
+        "railway:train_protection": "object",
+        "ref": "object",
+        "service": "str",
+        "source": "object",
+        "tunnel": "object",
+        "usage": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "id": 0,
+        "@id": 0,
+        "branch": 25,
+        "bridge": 27,
+        "construction:electrified": 29,
+        "construction:frequency": 29,
+        "construction:voltage": 29,
+        "electrified": 3,
+        "gauge": 5,
+        "layer": 27,
+        "loading_gauge": 29,
+        "maxspeed": 29,
+        "maxspeed:freight": 29,
+        "operator": 24,
+        "passenger_lines": 24,
+        "proposed:electrified": 28,
+        "proposed:frequency": 28,
+        "proposed:voltage": 28,
+        "railway": 0,
+        "railway:alsn": 29,
+        "railway:traffic_mode": 24,
+        "railway:train_protection": 29,
+        "ref": 29,
+        "service": 5,
+        "source": 29,
+        "tunnel": 29,
+        "usage": 24,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "id": "way/22774354",
+        "@id": "way/22774354",
+        "branch": "ОКТ",
+        "bridge": "yes",
+        "construction:electrified": "None",
+        "construction:frequency": "None",
+        "construction:voltage": "None",
+        "electrified": "no",
+        "gauge": "1520",
+        "layer": "1",
+        "loading_gauge": "None",
+        "maxspeed": "None",
+        "maxspeed:freight": "None",
+        "operator": "ОАО «Российские железные дороги»",
+        "passenger_lines": "1",
+        "proposed:electrified": "nan",
+        "proposed:frequency": "nan",
+        "proposed:voltage": "nan",
+        "railway": "rail",
+        "railway:alsn": "None",
+        "railway:traffic_mode": "mixed",
+        "railway:train_protection": "None",
+        "ref": "None",
+        "service": "nan",
+        "source": "None",
+        "tunnel": "None",
+        "usage": "main"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\river.geojson",
+      "stem": "river",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "river",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.165791,
+        59.347959,
+        28.266427,
+        59.430008
+      ],
+      "columns": [
+        "id",
+        "@id",
+        "description",
+        "name",
+        "name:ru",
+        "natural",
+        "type",
+        "water",
+        "alt_name",
+        "name:fi",
+        "old_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "id": "str",
+        "@id": "str",
+        "description": "str",
+        "name": "str",
+        "name:ru": "object",
+        "natural": "str",
+        "type": "str",
+        "water": "str",
+        "alt_name": "object",
+        "name:fi": "object",
+        "old_name": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "id": 0,
+        "@id": 0,
+        "description": 1,
+        "name": 1,
+        "name:ru": 2,
+        "natural": 0,
+        "type": 0,
+        "water": 0,
+        "alt_name": 2,
+        "name:fi": 2,
+        "old_name": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "id": "relation/227894",
+        "@id": "relation/227894",
+        "description": "water area of the Narva River",
+        "name": "nan",
+        "name:ru": "None",
+        "natural": "water",
+        "type": "multipolygon",
+        "water": "river",
+        "alt_name": "None",
+        "name:fi": "None",
+        "old_name": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\roads.geojson",
+      "stem": "roads",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "roads",
+      "features": 414,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiLineString"
+      ],
+      "bounds": [
+        28.161499,
+        59.306256,
+        28.297434,
+        59.425548
+      ],
+      "columns": [
+        "highway_type",
+        "highway_type_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "highway_type": "str",
+        "highway_type_id": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "highway_type": 0,
+        "highway_type_id": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "highway_type": "федеральная",
+        "highway_type_id": "50"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\water.geojson",
+      "stem": "water",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "water",
+      "features": 5,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.157736,
+        59.296075,
+        28.304581,
+        59.42686
+      ],
+      "columns": [
+        "id",
+        "natural",
+        "water",
+        "name:ru",
+        "natural_2",
+        "type",
+        "geometry"
+      ],
+      "dtypes": {
+        "id": "str",
+        "natural": "str",
+        "water": "str",
+        "name:ru": "str",
+        "natural_2": "str",
+        "type": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "id": 1,
+        "natural": 2,
+        "water": 1,
+        "name:ru": 4,
+        "natural_2": 4,
+        "type": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "id": "nan",
+        "natural": "nan",
+        "water": "nan",
+        "name:ru": "nan",
+        "natural_2": "nan",
+        "type": "nan"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\bakery.geojson",
+      "stem": "bakery",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.215137,
+        59.38552,
+        28.223679,
+        59.387529
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "65",
+        "service_name": "булочная",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\bank.geojson",
+      "stem": "bank",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.223453,
+        59.385619,
+        28.223453,
+        59.385619
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 1
+      },
+      "invalid_geometries": 1,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "100",
+        "service_name": "отделение банка",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\bar.geojson",
+      "stem": "bar",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.205213,
+        59.360019,
+        28.226576,
+        59.361429
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "int32",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "бар",
+        "service_id": "63",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\beauty.geojson",
+      "stem": "beauty",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.219481,
+        59.382142,
+        28.219481,
+        59.382142
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 3
+      },
+      "invalid_geometries": 3,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "105",
+        "service_name": "салон красоты",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\blocks.geojson",
+      "stem": "blocks",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 53,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.202288,
+        59.352131,
+        28.236829,
+        59.390394
+      ],
+      "columns": [
+        "FID",
+        "geometry"
+      ],
+      "dtypes": {
+        "FID": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "FID": 53,
+        "geometry": 0
+      },
+      "invalid_geometries": 3,
+      "empty_geometries": 0,
+      "sample": {
+        "FID": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\bus_stop.geojson",
+      "stem": "bus_stop",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 15,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.214173,
+        59.381547,
+        28.225197,
+        59.390203
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 15,
+        "service_name": 0,
+        "capacity": 15,
+        "geometry": 7
+      },
+      "invalid_geometries": 7,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "остановка наземного общественного транспорта",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\cafe.geojson",
+      "stem": "cafe",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 10,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202855,
+        59.353149,
+        28.227753,
+        59.388314
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 10,
+        "geometry": 2
+      },
+      "invalid_geometries": 2,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "61",
+        "service_name": "кафе",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\camp.geojson",
+      "stem": "camp",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.220541,
+        59.351632,
+        28.220541,
+        59.351632
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "112",
+        "service_name": "camp"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\convenience.geojson",
+      "stem": "convenience",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 12,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.211518,
+        59.353241,
+        28.220837,
+        59.389007
+      ],
+      "columns": [
+        "service_id",
+        "srevice_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "srevice_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "srevice_name": 0,
+        "capacity": 12,
+        "geometry": 5
+      },
+      "invalid_geometries": 5,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "90",
+        "srevice_name": "продукты (магазин у дома)",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\electronics_industry.geojson",
+      "stem": "electronics_industry",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.21044,
+        59.368341,
+        28.21284,
+        59.369709
+      ],
+      "columns": [
+        "service_id",
+        "capacity",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "capacity": "object",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "capacity": 1,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "capacity": "None",
+        "service_name": "объект электроники и высоких технологий"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\embankment.geojson",
+      "stem": "embankment",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.20943,
+        59.369457,
+        28.212246,
+        59.372834
+      ],
+      "columns": [
+        "service_name",
+        "capacity",
+        "service_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "capacity": "object",
+        "service_id": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "capacity": 2,
+        "service_id": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "набережная",
+        "capacity": "None",
+        "service_id": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\hotel.geojson",
+      "stem": "hotel",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.224686,
+        59.383804,
+        28.224686,
+        59.383804
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 3
+      },
+      "invalid_geometries": 3,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "110",
+        "service_name": "гостиница",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\houseware.geojson",
+      "stem": "houseware",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.217757,
+        59.385824,
+        28.223016,
+        59.388608
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 2
+      },
+      "invalid_geometries": 2,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "92",
+        "service_name": "хозяйственные товары",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\kindergarten.geojson",
+      "stem": "kindergarten",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.220274,
+        59.355175,
+        28.22252,
+        59.387029
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "21",
+        "service_name": "kindergarden",
+        "capacity": "200"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\landuse.geojson",
+      "stem": "landuse",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 22,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.20766,
+        59.360901,
+        28.23009,
+        59.391007
+      ],
+      "columns": [
+        "CLASSID",
+        "function",
+        "geometry"
+      ],
+      "dtypes": {
+        "CLASSID": "object",
+        "function": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "CLASSID": 22,
+        "function": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "CLASSID": "None",
+        "function": "Инженерная инфраструктура"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\light_industry.geojson",
+      "stem": "light_industry",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.226172,
+        59.361029,
+        28.229403,
+        59.364586
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "объект легкой промышленности",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\mall.geojson",
+      "stem": "mall",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.223209,
+        59.385688,
+        28.223209,
+        59.385688
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 1
+      },
+      "invalid_geometries": 1,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "57",
+        "service_name": "торгово-развлекательный центр",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\museum.geojson",
+      "stem": "museum",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.201899,
+        59.355977,
+        28.201899,
+        59.355977
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "50",
+        "service_name": "музей",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\park.geojson",
+      "stem": "park",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.217202,
+        59.352527,
+        28.229667,
+        59.385186
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 2,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "park",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\pharmacy.geojson",
+      "stem": "pharmacy",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 12,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202747,
+        59.354658,
+        28.222409,
+        59.388787
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 12,
+        "geometry": 5
+      },
+      "invalid_geometries": 5,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "34",
+        "service_name": "аптека",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\pitch.geojson",
+      "stem": "pitch",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 9,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.215134,
+        59.382084,
+        28.226206,
+        59.389419
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 9,
+        "capacity": 9,
+        "geometry": 6
+      },
+      "invalid_geometries": 6,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "спортивная площадка",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\playground.geojson",
+      "stem": "playground",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.214323,
+        59.384285,
+        28.226317,
+        59.38781
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 4,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "детская площадка",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\polyclinic.geojson",
+      "stem": "polyclinic",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.221932,
+        59.384321,
+        28.223681,
+        59.384893
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "28",
+        "service_name": "Поликлиника",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\roads.geojson",
+      "stem": "roads",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 55,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiLineString"
+      ],
+      "bounds": [
+        28.202016,
+        59.349902,
+        28.233633,
+        59.389665
+      ],
+      "columns": [
+        "highway_type",
+        "highway_type_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "highway_type": "str",
+        "highway_type_id": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "highway_type": 1,
+        "highway_type_id": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 1,
+      "sample": {
+        "highway_type": "местная",
+        "highway_type_id": "52"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\school.geojson",
+      "stem": "school",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.220047,
+        59.383757,
+        28.220047,
+        59.383757
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "service_name": "str",
+        "capacity": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "22",
+        "service_name": "Школа",
+        "capacity": "200"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\supermarket.geojson",
+      "stem": "supermarket",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 7,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221815,
+        59.386255,
+        28.221815,
+        59.386255
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 7,
+        "geometry": 6
+      },
+      "invalid_geometries": 6,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "89",
+        "service_name": "супермаркет",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\предложение\\university.geojson",
+      "stem": "university",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "proposal",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.212103,
+        59.354205,
+        28.212103,
+        59.354205
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "27",
+        "service_name": "university"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\bakery.geojson",
+      "stem": "bakery",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221144,
+        59.37667,
+        28.221144,
+        59.37667
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "65",
+        "service_name": "булочная",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\bank.geojson",
+      "stem": "bank",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.218537,
+        59.372177,
+        28.218994,
+        59.375861
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "100",
+        "service_name": "отделение банка",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\bar.geojson",
+      "stem": "bar",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.225676,
+        59.377055,
+        28.225676,
+        59.377055
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "int32",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "бар",
+        "service_id": "63",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\beach.geojson",
+      "stem": "beach",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.197593,
+        59.340647,
+        28.205689,
+        59.39748
+      ],
+      "columns": [
+        "service_name",
+        "capacity",
+        "service_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "capacity": "object",
+        "service_id": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "capacity": 4,
+        "service_id": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "пляж",
+        "capacity": "None",
+        "service_id": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\beauty.geojson",
+      "stem": "beauty",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.218708,
+        59.375327,
+        28.227087,
+        59.378036
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "105",
+        "service_name": "салон красоты",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\boilerhouse.geojson",
+      "stem": "boilerhouse",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.210533,
+        59.362138,
+        28.224012,
+        59.370524
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 2,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "котельная",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\bus_stop.geojson",
+      "stem": "bus_stop",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 15,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202875,
+        59.356082,
+        28.233721,
+        59.392761
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 15,
+        "service_name": 0,
+        "capacity": 15,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "остановка наземного общественного транспорта",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\cafe.geojson",
+      "stem": "cafe",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 5,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.214137,
+        59.371885,
+        28.226208,
+        59.37727
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 5,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "61",
+        "service_name": "кафе",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\cell_tower.geojson",
+      "stem": "cell_tower",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 20,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.208241,
+        59.357259,
+        28.258298,
+        59.420906
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 20,
+        "service_name": 0,
+        "capacity": 20,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "вышка связи",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\cemetery.geojson",
+      "stem": "cemetery",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.222538,
+        59.372988,
+        28.232143,
+        59.375906
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "кладбище",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\chemical.geojson",
+      "stem": "chemical",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.228976,
+        59.359301,
+        28.236443,
+        59.366562
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "объект химической промышленности",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\clothes.geojson",
+      "stem": "clothes",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 6,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.220064,
+        59.375861,
+        28.226249,
+        59.377283
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 6,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "93",
+        "service_name": "одежда и обувь",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\college.geojson",
+      "stem": "college",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.20672,
+        59.355429,
+        28.20672,
+        59.355429
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "26",
+        "service_name": "учреждения среднего профессионального образования",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\community_centre.geojson",
+      "stem": "community_centre",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.219718,
+        59.375278,
+        28.219718,
+        59.375278
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "49",
+        "service_name": "дворец культуры",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\construction.geojson",
+      "stem": "construction",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.20676,
+        59.355632,
+        28.223622,
+        59.364998
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 4,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 1
+      },
+      "invalid_geometries": 1,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "объект строительной промышленности ",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\convenience.geojson",
+      "stem": "convenience",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 8,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.207034,
+        59.375703,
+        28.233647,
+        59.37748
+      ],
+      "columns": [
+        "service_id",
+        "srevice_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "srevice_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "srevice_name": 0,
+        "capacity": 8,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "90",
+        "srevice_name": "продукты (магазин у дома)",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\dentist.geojson",
+      "stem": "dentist",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.207322,
+        59.361187,
+        28.218306,
+        59.37396
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "30",
+        "service_name": "стоматологическая клиника",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\electronic.geojson",
+      "stem": "electronic",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.228935,
+        59.377387,
+        28.228935,
+        59.377387
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "94",
+        "service_name": "бытовая техника",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\embankment.geojson",
+      "stem": "embankment",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.205605,
+        59.376793,
+        28.212285,
+        59.37928
+      ],
+      "columns": [
+        "service_name",
+        "capacity",
+        "service_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "capacity": "object",
+        "service_id": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "capacity": 1,
+        "service_id": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "набережная",
+        "capacity": "None",
+        "service_id": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\emergency.geojson",
+      "stem": "emergency",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.208317,
+        59.361915,
+        28.208317,
+        59.361915
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "39",
+        "service_name": "станция скорой медицинской помощи",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\engineering.geojson",
+      "stem": "engineering",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.215683,
+        59.362221,
+        28.220071,
+        59.36508
+      ],
+      "columns": [
+        "service_name",
+        "capacity",
+        "service_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "capacity": "object",
+        "service_id": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "capacity": 1,
+        "service_id": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "объект машиностроения",
+        "capacity": "None",
+        "service_id": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\extra_education.geojson",
+      "stem": "extra_education",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 3,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.216661,
+        59.365806,
+        28.226519,
+        59.377335
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 3,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "23",
+        "service_name": "дополнительное образование детей (языковая, искусств,спортивная школы)",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\farmland.geojson",
+      "stem": "farmland",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 13,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.201677,
+        59.329322,
+        28.270586,
+        59.410907
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 13,
+        "service_name": 0,
+        "capacity": 13,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "сельскохозяйственное поле",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\fire_station.geojson",
+      "stem": "fire_station",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.218323,
+        59.374711,
+        28.218744,
+        59.374952
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "79",
+        "service_name": "пожарная часть",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\food_industry.geojson",
+      "stem": "food_industry",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.211604,
+        59.38296,
+        28.217395,
+        59.38574
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 2,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "объект пищевой промышленности",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\forest.geojson",
+      "stem": "forest",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 18,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.149163,
+        59.302132,
+        28.303756,
+        59.441566
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 18,
+        "capacity": 18,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "лес",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\fuel.geojson",
+      "stem": "fuel",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 6,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.224954,
+        59.376137,
+        28.243194,
+        59.378074
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 6,
+        "service_name": 0,
+        "capacity": 6,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "автозаправочная станция",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\hairdresser.geojson",
+      "stem": "hairdresser",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 3,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.218465,
+        59.3718,
+        28.22645,
+        59.377389
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 3,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "104",
+        "service_name": "парикмахерская",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\historic.geojson",
+      "stem": "historic",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 13,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.202876,
+        59.356177,
+        28.231013,
+        59.377148
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 13,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "113",
+        "service_name": "памятник",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\hospital.geojson",
+      "stem": "hospital",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.207497,
+        59.361214,
+        28.208778,
+        59.361671
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "35",
+        "service_name": "больница",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\hostel.geojson",
+      "stem": "hostel",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:3857",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        3140123.629866,
+        8258017.206544,
+        3141200.339628,
+        8260794.494881
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "111",
+        "service_name": "хостел",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\hotel.geojson",
+      "stem": "hotel",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.206061,
+        59.357137,
+        28.2224,
+        59.375868
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "110",
+        "service_name": "гостиница",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\household.geojson",
+      "stem": "household",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.223318,
+        59.376133,
+        28.229565,
+        59.377408
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 4,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "бытовые услуги",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\houseware.geojson",
+      "stem": "houseware",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221295,
+        59.376021,
+        28.224464,
+        59.377246
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "92",
+        "service_name": "хозяйственные товары",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\hydroelectric_pp.geojson",
+      "stem": "hydroelectric_pp",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.209778,
+        59.367288,
+        28.2118,
+        59.368254
+      ],
+      "columns": [
+        "service_name",
+        "capacity",
+        "service_id",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "capacity": "object",
+        "service_id": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "capacity": 1,
+        "service_id": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "гидроэлектростанция",
+        "capacity": "None",
+        "service_id": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\kindergarten.geojson",
+      "stem": "kindergarten",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 3,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.205353,
+        59.357502,
+        28.229872,
+        59.379595
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "21",
+        "service_name": "детский сад",
+        "capacity": "205"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\lawyer.geojson",
+      "stem": "lawyer",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.220075,
+        59.376132,
+        28.220075,
+        59.376132
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "102",
+        "service_name": "юридические услуги",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\library.geojson",
+      "stem": "library",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.226566,
+        59.377311,
+        28.226566,
+        59.377311
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "48",
+        "service_name": "библиотека",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\light_industry.geojson",
+      "stem": "light_industry",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.195784,
+        59.353534,
+        28.202973,
+        59.357243
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "объект легкой промышленности",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\mall.geojson",
+      "stem": "mall",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.218425,
+        59.376038,
+        28.223351,
+        59.377139
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "57",
+        "service_name": "торгово-развлекательный центр",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\marketplace.geojson",
+      "stem": "marketplace",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.22104,
+        59.376866,
+        28.22104,
+        59.376866
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "91",
+        "service_name": "рынок",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\mfz.geojson",
+      "stem": "mfz",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202241,
+        59.358761,
+        28.202241,
+        59.358761
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "47",
+        "service_name": "многофункциональный центр предоставления государственных и муниципальных услуг",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\museum.geojson",
+      "stem": "museum",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 3,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.206343,
+        59.374678,
+        28.217706,
+        59.376575
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 3,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "50",
+        "service_name": "музей",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\orphanage.geojson",
+      "stem": "orphanage",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.228921,
+        59.381544,
+        28.228921,
+        59.381544
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "46",
+        "service_name": "детский дом-интернат",
+        "capacity": "56"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\outpost.geojson",
+      "stem": "outpost",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 16,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202583,
+        59.358166,
+        28.228967,
+        59.380514
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 16,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "99",
+        "service_name": "пункт выдачи",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\park.geojson",
+      "stem": "park",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPolygon"
+      ],
+      "bounds": [
+        28.193657,
+        59.350063,
+        28.219053,
+        59.376297
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 4,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "парк",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\parking.geojson",
+      "stem": "parking",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 7,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.206692,
+        59.374232,
+        28.222799,
+        59.377871
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 7,
+        "service_name": 0,
+        "capacity": 7,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "парковка",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\pharmacy.geojson",
+      "stem": "pharmacy",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 9,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.206912,
+        59.374987,
+        28.228248,
+        59.377572
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 9,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "34",
+        "service_name": "аптека",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\pitch.geojson",
+      "stem": "pitch",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 9,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.201531,
+        59.358563,
+        28.22723,
+        59.38069
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 9,
+        "capacity": 9,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "спортивная площадка",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\playground.geojson",
+      "stem": "playground",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 3,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.205429,
+        59.359439,
+        28.224995,
+        59.378765
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 3,
+        "service_name": 0,
+        "capacity": 3,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "детская площадка",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\police.geojson",
+      "stem": "police",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.207691,
+        59.362452,
+        28.207691,
+        59.362452
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "полицейский участок",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\polyclinic.geojson",
+      "stem": "polyclinic",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.20601,
+        59.360539,
+        28.20666,
+        59.360768
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 2,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "28",
+        "service_name": "поликлиника",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\post_office.geojson",
+      "stem": "post_office",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.20227,
+        59.358716,
+        28.218438,
+        59.372153
+      ],
+      "columns": [
+        "capacity",
+        "service_id",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "capacity": "object",
+        "service_id": "int32",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "capacity": 2,
+        "service_id": 0,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "capacity": "None",
+        "service_id": "98",
+        "service_name": "почтовое отделение"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\pumping_station.geojson",
+      "stem": "pumping_station",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.224294,
+        59.357081,
+        28.224294,
+        59.357081
+      ],
+      "columns": [
+        "service_id",
+        "capacity",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "capacity": "object",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "capacity": 1,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "capacity": "None",
+        "service_name": "насосная станция"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\recruitment.geojson",
+      "stem": "recruitment",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.202241,
+        59.358761,
+        28.202241,
+        59.358761
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "47",
+        "service_name": "многофункциональный центр предоставления государственных и муниципальных услуг",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\rehabilitation.geojson",
+      "stem": "rehabilitation",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.207871,
+        59.361395,
+        28.207871,
+        59.361395
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "33",
+        "service_name": "реабилитационный сервис",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\religion.geojson",
+      "stem": "religion",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 4,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.194051,
+        59.351464,
+        28.223869,
+        59.374721
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 4,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "114",
+        "service_name": "религиозный объект",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\restaurant.geojson",
+      "stem": "restaurant",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221813,
+        59.375592,
+        28.221813,
+        59.375592
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "62",
+        "service_name": "ресторан",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\school.geojson",
+      "stem": "school",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 2,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.210619,
+        59.362953,
+        28.225507,
+        59.379776
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "int32",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "22",
+        "service_name": "школа",
+        "capacity": "275"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\sport_centre.geojson",
+      "stem": "sport_centre",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221865,
+        59.374387,
+        28.221865,
+        59.374387
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "68",
+        "service_name": "спортивный зал",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\stadium.geojson",
+      "stem": "stadium",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 7,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.201828,
+        59.357364,
+        28.226789,
+        59.381987
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 7,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "59",
+        "service_name": "стадион",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\substation.geojson",
+      "stem": "substation",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 23,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.201644,
+        59.356144,
+        28.230705,
+        59.384996
+      ],
+      "columns": [
+        "service_name",
+        "service_id",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_name": "str",
+        "service_id": "object",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_name": 0,
+        "service_id": 23,
+        "capacity": 23,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_name": "трансформаторная подстанция",
+        "service_id": "None",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\supermarket.geojson",
+      "stem": "supermarket",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 7,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.207498,
+        59.35823,
+        28.228824,
+        59.377202
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 7,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "89",
+        "service_name": "супермаркет",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\swimming_pool.geojson",
+      "stem": "swimming_pool",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.221172,
+        59.373937,
+        28.221172,
+        59.373937
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "67",
+        "service_name": "бассейн",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\train_building.geojson",
+      "stem": "train_building",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.233966,
+        59.367841,
+        28.233966,
+        59.367841
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "81",
+        "service_name": "железнодорожный вокзал",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\train_station.geojson",
+      "stem": "train_station",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.234017,
+        59.367187,
+        28.234017,
+        59.367187
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "service_name": "железнодорожная станция",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\university.geojson",
+      "stem": "university",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.206614,
+        59.355445,
+        28.206614,
+        59.355445
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "27",
+        "service_name": "учреждения высшего профессионального образования",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\veterinary.geojson",
+      "stem": "veterinary",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.219464,
+        59.371068,
+        28.219464,
+        59.371068
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "107",
+        "service_name": "ветеринарная клиника",
+        "capacity": "None"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\wastewater_plant.geojson",
+      "stem": "wastewater_plant",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Polygon"
+      ],
+      "bounds": [
+        28.205767,
+        59.404696,
+        28.20747,
+        59.406148
+      ],
+      "columns": [
+        "service_id",
+        "capacity",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "object",
+        "capacity": "object",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 1,
+        "capacity": 1,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "None",
+        "capacity": "None",
+        "service_name": "очистное сооружение"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\water_works.geojson",
+      "stem": "water_works",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "Point"
+      ],
+      "bounds": [
+        28.223691,
+        59.357145,
+        28.223691,
+        59.357145
+      ],
+      "columns": [
+        "service_id",
+        "capacity",
+        "service_name",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "str",
+        "capacity": "object",
+        "service_name": "str",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "capacity": 1,
+        "service_name": 0,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "",
+        "capacity": "None",
+        "service_name": "водозаборное сооружение"
+      }
+    },
+    {
+      "file": "Ивангородское городское поселение\\сервисы\\women_clinic.geojson",
+      "stem": "women_clinic",
+      "suffix": ".geojson",
+      "layer": null,
+      "role": "service",
+      "features": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": [
+        "MultiPoint"
+      ],
+      "bounds": [
+        28.207837,
+        59.36134,
+        28.207837,
+        59.36134
+      ],
+      "columns": [
+        "service_id",
+        "service_name",
+        "capacity",
+        "geometry"
+      ],
+      "dtypes": {
+        "service_id": "int32",
+        "service_name": "str",
+        "capacity": "object",
+        "geometry": "geometry"
+      },
+      "null_counts": {
+        "service_id": 0,
+        "service_name": 0,
+        "capacity": 1,
+        "geometry": 0
+      },
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "sample": {
+        "service_id": "32",
+        "service_name": "женская консультация",
+        "capacity": "None"
+      }
+    }
+  ],
+  "errors": []
+}

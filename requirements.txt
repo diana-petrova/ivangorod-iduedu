@@ -1,0 +1,12 @@
+# Python 3.12
+# Установка: .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+iduedu==3.7.0
+geopandas==1.2.1
+pyogrio==0.13.0
+shapely==2.2.0
+pandas==3.1.2
+numpy==2.5.5
+networkx==3.7
+matplotlib==3.11.2
+mapclassify==2.11.0
+pyarrow==26.0.1

@@ -1,0 +1,20 @@
+# Окружение и кэши
+.venv*/
+__pycache__/
+*.py[cod]
+.iduedu_cache/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Исходные и производные геоданные (тяжёлые)
+inbox/*.zip
+inbox/*.rar
+data/raw/
+data/processed/
+data/interim/*
+!data/interim/.gitkeep
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
