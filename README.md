@@ -12,6 +12,8 @@
 
 **Публикация:** [github.com/diana-petrova/ivangorod-iduedu](https://github.com/diana-petrova/ivangorod-iduedu)
 
+**Дашборд:** [diana-petrova.github.io/ivangorod-iduedu/dashboard.html](https://diana-petrova.github.io/ivangorod-iduedu/dashboard.html)
+
 **Ноутбук с таблицами и картами:** [`notebooks/ivangorod_accessibility.ipynb`](notebooks/ivangorod_accessibility.ipynb)
 
 > В файлах, папках и коде сохранены технические имена `baseline` и `mp`,
@@ -181,6 +183,8 @@ python -m venv .venv
 .\run_all.ps1
 
 # 3. Дашборд
+# публичная ссылка: https://diana-petrova.github.io/ivangorod-iduedu/dashboard.html
+# локальный сервер нужен только для запуска dashboard.html из папки:
 .\.venv\Scripts\python.exe -m http.server 8000
 # открыть http://localhost:8000/dashboard.html
 
