@@ -40,6 +40,10 @@ BOUNDARIES = {
     "baseline": BASE / "data" / "raw" / "ivangorod_export_2026-10-20" / "Ивангородское городское поселение" / "boundary.geojson",
     "mp": BASE / "data" / "raw" / "mp_2026-12-13" / "Основа" / "boundary.geojson",
 }
+SCENARIO_LABELS = {
+    "baseline": "Базовый сценарий",
+    "mp": "Предложение",
+}
 
 MODES = {
     "walk": {
@@ -313,10 +317,10 @@ def main() -> None:
             if not row.get("objects"):
                 continue
             lines.append(
-                f"| {payload['scenario']} | {payload['mode_label']} | {row.get('label', row['group'])} | "
+                f"| {SCENARIO_LABELS.get(payload['scenario'], payload['scenario'])} | {payload['mode_label']} | {row.get('label', row['group'])} | "
                 f"{row['objects']} | {row['area_km2']} | {row['share_boundary']:.1%} |"
                 if row.get("share_boundary") is not None
-                else f"| {payload['scenario']} | {payload['mode_label']} | {row.get('label', row['group'])} | {row['objects']} | {row['area_km2']} | — |"
+                else f"| {SCENARIO_LABELS.get(payload['scenario'], payload['scenario'])} | {payload['mode_label']} | {row.get('label', row['group'])} | {row['objects']} | {row['area_km2']} | — |"
             )
     lines += [
         "",

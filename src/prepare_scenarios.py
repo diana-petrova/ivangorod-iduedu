@@ -436,7 +436,7 @@ def main() -> None:
 
     crosswalk = block_crosswalk(loaded["baseline"][0], loaded["mp"][0])
     crosswalk.to_csv(OUT / "block_crosswalk.csv", index=False, encoding="utf-8-sig")
-    print(f"\nCrosswalk: {len(crosswalk)} matched baseline blocks")
+    print(f"\nCrosswalk: {len(crosswalk)} кварталов базового сценария сопоставлено")
 
     (OUT / "summary.json").write_text(
         json.dumps({"scenarios": summaries, "crosswalk_rows": int(len(crosswalk))}, ensure_ascii=False, indent=2),

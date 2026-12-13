@@ -3,7 +3,7 @@
   "mode": "walk",
   "mode_label": "Пешком",
   "graph": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\data\\processed\\ivangorod_walk.urbangraph",
-  "generated_at_utc": "2026-12-13T21:38:36+00:00",
+  "generated_at_utc": "2026-12-13T22:30:17+00:00",
   "coverage_groups": [
     "education",
     "healthcare",
@@ -82,7 +82,7 @@
       "share_boundary": 0.0498
     }
   ],
-  "runtime_sec": 8.4,
+  "runtime_sec": 9.29,
   "params": {
     "geometry_type": "ways",
     "road_buffer_size_m": 5.0,

@@ -15,7 +15,7 @@ function Run-Step([string]$title, [string]$script, [string[]]$arguments = @()) {
     & $python (Join-Path $PSScriptRoot $script) @arguments
 }
 
-Run-Step "1/8. Подготовка сценариев baseline/МП" "src\prepare_scenarios.py"
+Run-Step "1/8. Подготовка базового сценария и предложения" "src\prepare_scenarios.py"
 Run-Step "2/8. Фильтрация GTFS" "src\gtfs_utils.py"
 
 if (-not $SkipGraphs) {

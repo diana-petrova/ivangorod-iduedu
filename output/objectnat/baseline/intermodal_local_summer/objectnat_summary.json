@@ -3,7 +3,7 @@
   "mode": "intermodal_local_summer",
   "mode_label": "Пешком + 7/81, лето",
   "graph": "C:\\Users\\Diana\\Ivangorod_IDUEDU\\data\\processed\\ivangorod_intermodal_local_summer_2026-06-15.urbangraph",
-  "generated_at_utc": "2026-12-13T21:38:46+00:00",
+  "generated_at_utc": "2026-12-13T22:30:27+00:00",
   "coverage_groups": [
     "education",
     "healthcare",
@@ -82,7 +82,7 @@
       "share_boundary": 0.0498
     }
   ],
-  "runtime_sec": 9.12,
+  "runtime_sec": 9.93,
   "params": {
     "geometry_type": "ways",
     "road_buffer_size_m": 5.0,

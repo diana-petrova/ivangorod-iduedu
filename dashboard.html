@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ивангород: доступность сервисов — baseline и МП</title>
+  <title>Ивангород: доступность сервисов — базовый сценарий и предложение</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <style>
     :root {
@@ -79,7 +79,7 @@
 <header>
   <div>
     <h1>Ивангород: доступность сервисов</h1>
-    <p>Baseline и проект межевания 13.12.26. Пешком и пешком + местные автобусы 7/81. Порог — 15 минут; ObjectNat — зоны покрытия и изохроны.</p>
+    <p>Базовый сценарий и предложение (проект межевания 13.12.26). Пешком и пешком + местные автобусы 7/81. Порог — 15 минут; ObjectNat — зоны покрытия и изохроны.</p>
   </div>
   <div class="kpis">
     <div class="kpi"><b id="kpi-population">—</b><span>Население</span></div>
@@ -92,8 +92,8 @@
 <div class="toolbar">
   <label>Сценарий
     <select id="scenario">
-      <option value="baseline">Baseline</option>
-      <option value="mp">МП 13.12.26</option>
+      <option value="baseline">Базовый сценарий</option>
+      <option value="mp">Предложение</option>
     </select>
   </label>
   <label>Показатель
@@ -158,7 +158,7 @@
     <h2>Как читать</h2>
     <p class="note">
       Доли — доля населения квартала, для которой сервис доступен за 15 минут.
-      Для МП население аномально завышено, поэтому сравнивайте <b>проценты и Δ п.п.</b>, а не абсолютные числа.
+      Для предложения население аномально завышено, поэтому сравнивайте <b>проценты и Δ п.п.</b>, а не абсолютные числа.
     </p>
     <p class="note">
       ObjectNat: покрытие — от сервисов к кварталам; изохроны — от кварталов по уличной сети.
@@ -166,10 +166,10 @@
     </p>
     <h2>Данные</h2>
     <div class="links">
-      <a href="output/comparison/comparison.md">Сравнение baseline и МП</a>
+      <a href="output/comparison/comparison.md">Сравнение базового сценария и предложения</a>
       <a href="output/objectnat/objectnat_summary.md">ObjectNat: покрытие и изохроны</a>
-      <a href="output/dashboard/baseline/blocks_metrics.geojson">Метрики baseline (GeoJSON)</a>
-      <a href="output/dashboard/mp/blocks_metrics.geojson">Метрики МП (GeoJSON)</a>
+      <a href="output/dashboard/baseline/blocks_metrics.geojson">Метрики базового сценария (GeoJSON)</a>
+      <a href="output/dashboard/mp/blocks_metrics.geojson">Метрики предложения (GeoJSON)</a>
       <a href="output/comparison/maps/school_share_15min.png">Карта школ (PNG)</a>
     </div>
     <p class="note" style="margin-top:14px;">
@@ -284,7 +284,7 @@ function popupBlock(feature) {
   const value = formatValue(numeric(p[state.metric]), metric.type);
   const rows = [
     `<div class="popup-title">Квартал ${p.block_id}</div>`,
-    `<span class="pill">${state.scenario === "baseline" ? "Baseline" : "МП"}</span>`,
+    `<span class="pill">${state.scenario === "baseline" ? "Базовый сценарий" : "Предложение"}</span>`,
     `<div>Население: <b>${formatCount(numeric(p.population))}</b></div>`,
     `<div>${metric.label}: <b>${value}</b></div>`,
     `<div>Школа: ${formatPct(numeric(p.school_share_15min))}</div>`,
