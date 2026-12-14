@@ -180,7 +180,7 @@
       line-height: 1.4;
     }
     #map { position: relative; flex: 1; min-height: 420px; background: #dfe8e5; }
-    .line-legend[hidden], .subcontrols[hidden] { display: none; }
+    .line-legend[hidden], .subcontrols[hidden], #legend-section[hidden] { display: none; }
     #status {
       position: absolute;
       left: 12px;
@@ -282,7 +282,7 @@
       </div>
     </section>
 
-    <section>
+    <section id="legend-section">
       <h2>Легенда</h2>
       <div class="legend">
         <div class="legend-title" id="legend-title">—</div>
@@ -422,6 +422,7 @@ const MEASURES = {
 const state = {
   scenario: "baseline",
   service: "school",
+  lastService: "school",
   measure: "share",
   network: "walk",
   coverage: false,
@@ -518,6 +519,10 @@ function setStatus(text) {
 
 function fillServiceSelect() {
   const select = $("service");
+  const none = document.createElement("option");
+  none.value = "none";
+  none.textContent = "Не показывать";
+  select.appendChild(none);
   for (const group of SERVICE_ORDER) {
     const optgroup = document.createElement("optgroup");
     optgroup.label = group.label;
@@ -533,10 +538,16 @@ function fillServiceSelect() {
 }
 
 function serviceInfo() {
-  return SERVICES[state.service];
+  return SERVICES[state.service] || null;
+}
+
+function coverageServiceInfo() {
+  return SERVICES[state.lastService] || null;
 }
 
 function metricConfig() {
+  const service = serviceInfo();
+  if (!service) return null;
   const measure = MEASURES[state.measure];
   const field = state.measure === "share"
     ? `${state.service}_share_15min`
@@ -548,6 +559,7 @@ function metricConfig() {
 
 function metricTitle() {
   const service = serviceInfo();
+  if (!service) return "Цвет кварталов выключен";
   if (state.measure === "share") return `${service.label}: доля в 15 мин`;
   if (state.measure === "time") return `${service.label}: время до ближайшего`;
   return `${service.label}: объектов в 15 мин`;
@@ -555,6 +567,10 @@ function metricTitle() {
 
 function metricDescription() {
   const service = serviceInfo();
+  if (!service) {
+    $("metric-explain").innerHTML = "<b>Цвет кварталов и легенда выключены.</b><br>Слои поверх карты — сеть, покрытие и изохроны — остаются доступны.";
+    return;
+  }
   const groupLabel = SERVICE_GROUPS[service.group] || service.group;
   let serviceText;
   if (service.kind === "group") {
@@ -594,6 +610,15 @@ function colorFor(value, type) {
 }
 
 function styleBlock(feature) {
+  if (!serviceInfo()) {
+    return {
+      color: "#7c8c87",
+      weight: 0.45,
+      opacity: 0.45,
+      fillColor: "#ffffff",
+      fillOpacity: 0
+    };
+  }
   const metric = metricConfig();
   const value = numeric(feature.properties[metric.field]);
   const population = numeric(feature.properties.population) || 0;
@@ -620,16 +645,20 @@ function styleNetwork(feature) {
 
 function popupBlock(feature, layer) {
   const p = feature.properties;
-  const metric = metricConfig();
-  const value = formatValue(numeric(p[metric.field]), metric.type);
   const rows = [
     `<div class="popup-title">Квартал ${p.block_id}</div>`,
     `<span class="pill">${state.scenario === "baseline" ? "Базовый сценарий" : "Предложение"}</span>`,
     `<div>Население: <b>${formatCount(numeric(p.population))}</b></div>`,
-    `<div>${metricTitle()}: <b>${value}</b></div>`,
     `<div>Ближайший любой сервис: ${formatMin(numeric(p.service_access_any_min))}</div>`,
     `<div>Обеспеченность школами: ${formatPct(numeric(p.provision_strong))}</div>`
   ];
+  const metric = metricConfig();
+  if (metric) {
+    const value = formatValue(numeric(p[metric.field]), metric.type);
+    rows.splice(3, 0, `<div>${metricTitle()}: <b>${value}</b></div>`);
+  } else {
+    rows.splice(3, 0, "<div>Цвет кварталов выключен</div>");
+  }
   layer.bindPopup(rows.join(""));
 }
 
@@ -676,8 +705,28 @@ function updateServiceLayer() {
 
 function updateMetric() {
   if (!state.blocks) return;
-  const metric = metricConfig();
   const features = state.blocks.features;
+  const population = features.reduce((sum, feature) => sum + (numeric(feature.properties.population) || 0), 0);
+
+  $("kpi-population").textContent = formatCount(population);
+  $("kpi-blocks").textContent = formatCount(features.length);
+  $("kpi-services").textContent = formatCount(state.servicesData ? state.servicesData.features.length : null);
+
+  const service = serviceInfo();
+  if (!service) {
+    blocksLayer.setStyle(styleBlock);
+    $("measure").disabled = true;
+    $("legend-section").hidden = true;
+    $("kpi-value").textContent = "—";
+    $("kpi-label").textContent = "Цвет кварталов выключен";
+    $("kpi-value").title = "Заливка кварталов отключена";
+    return;
+  }
+
+  $("measure").disabled = false;
+  $("legend-section").hidden = false;
+
+  const metric = metricConfig();
   const values = features
     .map(feature => numeric(feature.properties[metric.field]))
     .filter(value => value != null);
@@ -692,7 +741,6 @@ function updateMetric() {
 
   blocksLayer.setStyle(styleBlock);
 
-  const population = features.reduce((sum, feature) => sum + (numeric(feature.properties.population) || 0), 0);
   const populationWithMetric = features.reduce(
     (sum, feature) => sum + (numeric(feature.properties[metric.field]) != null ? (numeric(feature.properties.population) || 0) : 0),
     0
@@ -710,9 +758,6 @@ function updateMetric() {
     headline = values[Math.floor(values.length / 2)];
   }
 
-  $("kpi-population").textContent = formatCount(population);
-  $("kpi-blocks").textContent = formatCount(features.length);
-  $("kpi-services").textContent = formatCount(state.servicesData ? state.servicesData.features.length : null);
   $("kpi-value").textContent = formatValue(headline, metric.type);
   $("kpi-label").textContent = metricTitle();
   $("kpi-value").title = metric.type === "share"
@@ -759,18 +804,22 @@ function updateExplanation() {
         : false;
   });
   $("coverage-mode").value = state.coverageMode;
-  const group = serviceInfo().group;
+  const coverageService = coverageServiceInfo();
+  const group = coverageService.group;
   const groupLabel = SERVICE_GROUPS[group] || group;
-  $("coverage-help").textContent = serviceInfo().kind === "group"
+  $("coverage-help").textContent = coverageService.kind === "group"
     ? `Покрытие: группа «${groupLabel}», все объекты.`
-    : `Покрытие: ${serviceInfo().label}. Показаны зоны только этого типа, не всей группы «${groupLabel}».`;
+    : `Покрытие: ${coverageService.label}. Показаны зоны только этого типа, не всей группы «${groupLabel}».`;
+  if (!serviceInfo()) {
+    $("coverage-help").textContent += ` Цвет кварталов выключен; покрытие — ${coverageService.label}, последний выбранный сервис.`;
+  }
 }
 
 async function updateCoverage() {
   const requestId = ++state.coverageRequestId;
   coverageLayer.clearLayers();
   if (!state.coverage) return;
-  const service = serviceInfo();
+  const service = coverageServiceInfo();
   const group = service.group;
   setStatus("Загрузка покрытия…");
   try {
@@ -781,7 +830,7 @@ async function updateCoverage() {
     if (requestId !== state.coverageRequestId) return;
     let features = data.features || [];
     if (service.kind === "object") {
-      features = features.filter(feature => feature.properties.service_type === state.service);
+      features = features.filter(feature => feature.properties.service_type === state.lastService);
     }
     if (!features.length) {
       setStatus("Для этого сервиса нет зоны покрытия");
@@ -880,6 +929,7 @@ function setScenario(scenario) {
 function bindEvents() {
   $("service").addEventListener("change", event => {
     state.service = event.target.value;
+    if (state.service !== "none") state.lastService = state.service;
     updateExplanation();
     updateServiceLayer();
     updateMetric();
